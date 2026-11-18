@@ -1,0 +1,41 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: var(--color-olive-950);
+  pointer-events: none;
+  contain: strict;
+}
+.bg canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+.fallback {
+  position: absolute;
+  inset: 0;
+  animation: fbIn 1.6s var(--ease-in-out) both;
+}
+.fallback video,
+.fallback img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.kb {
+  animation: kb 30s ease-in-out infinite alternate;
+}
+@keyframes fbIn {
+  from { opacity: 0; }
+}
+@keyframes kb {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.14) translate(-1.5%, -1%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kb { animation: none; }
+}

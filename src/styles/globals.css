@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+/* ============================================================
+   FASO, tokens
+   Primitivas do brandbook (pág. 28) + extensões para profundidade.
+   ============================================================ */
+@theme {
+  --color-sand-50: #eeece3;
+  --color-sand-100: #e6e3d6;
+  --color-sand-200: #d9d4c3;
+  --color-sage-300: #b9c098;
+  --color-olive-700: #43542c;
+  --color-olive-900: #2c3a1c;
+  --color-olive-950: #1e2614;
+  --color-earth-800: #321f16;
+  --color-earth-950: #24140d;
+  --color-sky-400: #849cc1;
+
+  --color-surface: var(--color-sand-50);
+  --color-surface-inverse: var(--color-olive-900);
+  --color-ink: var(--color-earth-800);
+  --color-ink-muted: rgb(50 31 22 / 0.72);
+  --color-line: rgb(67 84 44 / 0.22);
+  --color-on-photo: var(--color-sand-50);
+
+  --font-serif: var(--font-lora), "Lora", Georgia, serif;
+  /* Garet ainda não está disponível; trocar aqui quando chegar. */
+  --font-sans: var(--font-poppins), "Poppins", system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 52rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 90rem;
+}
+
+:root {
+  --dur-1: 200ms;
+  --dur-2: 400ms;
+  --dur-3: 800ms;
+  --dur-4: 1200ms;
+  --dur-5: 2400ms;
+
+  --pad-section: clamp(96px, 16vh, 200px);
+  --gutter-x: clamp(20px, 7vw, 112px);
+  --grid-gap: clamp(16px, 2vw, 32px);
+
+  --fs-display-xl: clamp(3.5rem, 10vw, 10rem);
+  --fs-display: clamp(2.75rem, 6vw, 6rem);
+  --fs-h1: clamp(2rem, 4vw, 3.5rem);
+  --fs-h2: clamp(1.5rem, 2.5vw, 2.25rem);
+  --fs-lead: clamp(1.125rem, 1.5vw, 1.375rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.6875rem;
+
+  --arch: 999px 999px 0 0;
+  --shadow-paper: 0 1px 1px rgb(50 31 22 / 0.06), 0 12px 24px -6px rgb(50 31 22 / 0.18),
+    0 40px 80px -20px rgb(36 20 13 / 0.35);
+
+  --scrim: linear-gradient(to top, rgb(50 31 22 / 0.82) 0%, rgb(50 31 22 / 0.45) 38%, rgb(50 31 22 / 0) 72%);
+  --chrome-ink: var(--color-olive-700);
+
+  color-scheme: light;
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-olive-950);
+    /* nada passa da largura da tela (o granulado fixo é maior que ela de propósito) */
+    overflow-x: clip;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: var(--fs-body);
+    line-height: 1.7;
+    color: var(--color-ink);
+    background: var(--color-olive-950);
+    overflow-x: clip;
+  }
+  body.is-loading {
+    overflow: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-sage-300);
+    color: var(--color-olive-950);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sky-400);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+  button {
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+  }
+  img,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+/* ============================================================
+   Tipografia (utilitários semânticos)
+   ============================================================ */
+@utility t-display-xl {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-display-xl);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+@utility t-display {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-display);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+}
+@utility t-h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-h1);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+@utility t-h2 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: 1.2;
+}
+@utility t-lead {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+}
+@utility t-body {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  max-width: 64ch;
+}
+@utility t-small {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+}
+@utility t-label {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-label);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility gutter {
+  padding-inline: var(--gutter-x);
+}
+@utility section-pad {
+  padding-block: var(--pad-section);
+}
+@utility arch {
+  border-radius: var(--arch);
+  overflow: hidden;
+  isolation: isolate;
+}
+@utility grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.12 0 0 0 0 0.08 0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    opacity: 0.045;
+    mix-blend-mode: multiply;
+  }
+}
+@utility sr-only-focusable {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  &:focus-visible {
+    position: fixed;
+    width: auto;
+    height: auto;
+    clip: auto;
+    z-index: 100;
+    top: 12px;
+    left: 12px;
+    padding: 10px 16px;
+    background: var(--color-sand-50);
+    color: var(--color-olive-700);
+    border-radius: 999px;
+  }
+}
+
+/* Palavras e letras divididas para animação */
+.split-word {
+  display: inline-block;
+  overflow: clip;
+  overflow-clip-margin: 0.12em;
+  vertical-align: top;
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
+}
+.split-inner {
+  display: inline-block;
+  will-change: transform;
+}
+
+#main {
+  position: relative;
+  z-index: 1;
+}
+/* fim imaginário sob o cabeçalho: o conteúdo some numa faixa suave antes de chegar ao topo da tela */
+[data-fade] {
+  --mt: -100000px;
+  --fade-a: clamp(64px, 9vh, 92px);
+  --fade-b: clamp(112px, 15vh, 150px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(var(--mt) + var(--fade-a)), #000 calc(var(--mt) + var(--fade-b)));
+  mask-image: linear-gradient(to bottom, transparent calc(var(--mt) + var(--fade-a)), #000 calc(var(--mt) + var(--fade-b)));
+}
+
+/* grão de película sobre o site inteiro: sutil, animado como filme */
+.film-grain {
+  position: fixed;
+  inset: -8%;
+  will-change: transform;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain 0.9s steps(6) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -3%); }
+  60% { transform: translate(-1%, 3%); }
+  80% { transform: translate(3%, 1%); }
+  100% { transform: translate(-2%, -2%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film-grain { animation: none; }
+}
+
+/* brilho que atravessa as janelas em arco ao passar o mouse */
+.sheen {
+  position: relative;
+}
+.sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgb(255 250 235 / 0.28) 48%, transparent 60%);
+  transform: translateX(-120%);
+  transition: transform 0s;
+}
+@media (hover: hover) {
+  .sheen:hover::after {
+    transform: translateX(120%);
+    transition: transform 1.4s var(--ease-out-expo);
+  }
+}
+
+/* cada frase começa numa linha nova (ver components/ui/lines.tsx) */
+.sentence {
+  display: block;
+}

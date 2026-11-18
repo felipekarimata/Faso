@@ -1,0 +1,5172 @@
+{
+  "grecia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 5168,
+        "height": 2908,
+        "orient": "h",
+        "color": "#784828",
+        "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAkAA4BaJbACdAEPeuvzAAD9UrPRiSe9jPECpLHgob/RNDN/9f2VMArzy/lAhNZk/JvuxV2ioAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/grecia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 7008,
+        "height": 4672,
+        "orient": "h",
+        "color": "#d8d8d8",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwC7AEQCOVn3nQAAP5rl2r1G23akIwsZtJPQBWrp1QbWclC9P8j6dPdNCV3qXpbVMTAIltLP+A/t/oSL13cRpxosjD3nrBgAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/grecia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 7360,
+        "height": 4912,
+        "orient": "h",
+        "color": "#58a8d8",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdAEVJsvBM8wAAMtEOnfKOeIPwhQJF+mjjbtInunrd1nRueLzKL8ntQqs5INNmmq66Z8psZS1rsf/FwfevD+A38cymMh6zAAiLf5wAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/grecia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3823,
+        "height": 2548,
+        "orient": "h",
+        "color": "#c8b8b8",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJQBOgCE+Je1AgAD+xRCgKQT48rSB8eMF8SfGU1RzuvnLCqA1q8nZKETYRhM896uHugKd2MSyVeEP7BIAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto4-1920.avif"
+            },
+            {
+              "w": 3823,
+              "src": "/media/grecia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 5630,
+        "height": 3746,
+        "orient": "h",
+        "color": "#d8b8a8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJagCdACyvDZhJIAA/mTNJAXbUZoKUB09XfVzWdxy+j9Vv+EKGD2bCvZE+X0XIeNh/ovzUSZ36IGetsJc8mXWyga7sAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/grecia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/grecia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/grecia/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/grecia/loop-1280.mp4",
+        "1920": "/media/grecia/loop-1920.mp4",
+        "2560": "/media/grecia/loop-1920.mp4"
+      },
+      "size1280": 1389786,
+      "size1920": 4716958,
+      "size2560": 4716958,
+      "poster": {
+        "avif": "/media/grecia/poster.avif",
+        "webp": "/media/grecia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAkAA4BaJbACdAEOjfV1AAD9nUcR9Bwht9aaE5Mdcujk7MjzDndOUpEZjhYUr5N7QK4jRq2LmyAAAAA="
+    }
+  },
+  "japao": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 6192,
+        "height": 4128,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQAAsAA4BaJZQAAgQSLIIYAAD+7OB/JZTLgIZPQ8Y9BHUHibc4F/BNb8gV4MfFFRFIO/Fd8mB55KpADN8V0x8VHr3yyg7og9RxMMqQBDOpIFKGgQ2AD6wA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/japao/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 7008,
+        "height": 4672,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAA4BaJbACdAYvr2w10aEJ7ygA/tRn3DLQT8LdpevXsnFN3zVrpEwl3EgbF27McBcX9b6JVlORX5fXhiwLtTZldTHnjUB18X2i4MqW20lznfneMpbobiZhdQAAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/japao/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 6192,
+        "height": 4128,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJYgCdACqlgiSPiAA/upNvOgQYh1rh3COB6vbwCc/hWHlen2qZAS7kFyz4efdoIElEth1b6axKIEReRqMY68jU8Sk9fyBItArkby3AAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/japao/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 5704,
+        "height": 3803,
+        "orient": "h",
+        "color": "#c8d8e8",
+        "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJZACdAEPh6sJ5hWNAAD+6Fqpp7boAlOqPP1D8Gn8pYNyyeOxL7shh6gHHCkWH2Tr9v6hRd+9snBkJ3k+NfjGt5DrEt23gSs5tTSc93xJgLYAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/japao/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 6240,
+        "height": 4160,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJYwCsADb6yJ/IAD+9LXeeJ76ixKIZCtD1GQvfHE1Woor4fPaxkB9GQCuKpaLXeZVIIsesy8K08LiocAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/japao/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/japao/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/japao/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/japao/loop-1280.mp4",
+        "1920": "/media/japao/loop-1920.mp4",
+        "2560": "/media/japao/loop-1920.mp4"
+      },
+      "size1280": 3203965,
+      "size1920": 6982855,
+      "size2560": 6982855,
+      "poster": {
+        "avif": "/media/japao/poster.avif",
+        "webp": "/media/japao/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAkAA4BaJZQC7ADPHTJkokgA/I/qMQEeaf4jrAn0ZFtIMgS373PWc55Enm0Nw266AvNDINTXo2RcDRShzwAA"
+    }
+  },
+  "italia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 5184,
+        "height": 3456,
+        "orient": "h",
+        "color": "#88a8d8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJQBOgCHX+3eDUADyoXsvUwvs8KpQWsdKXXWdfpKyfLt0kYHGL5GXe1bnM9cdNbxb0FaP2NUG+4UjhM7laTWj2URMngAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/italia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3768,
+        "height": 2826,
+        "orient": "h",
+        "color": "#387888",
+        "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAwAA4BaJbACdH8AGKFRVAlpAAD+6tj2kxTof2S9LI2xaPCAZp1fGMJywSTYm9myqHVjcLLyNvCqzRChtCVMAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto2-1920.avif"
+            },
+            {
+              "w": 3768,
+              "src": "/media/italia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 4225,
+        "height": 2648,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAgCdASoQAAoAA4BaJbACdAYvXJVlENMAAP7yXOeqa5020mHqP4Wz2ak1YHijvyZX7yYwJ1daTz8g8clohiWyd1AmNu36TM3RVeUgLmTQafVPNO+DG9lcZaf0Tgozg3a9AxFrEPSnoAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/italia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 4896,
+        "height": 3264,
+        "orient": "h",
+        "color": "#c8c8c8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAsAA4BaJZgC7AEOwKAAAP7nKMkN+PhhBiv5X9+pqe9PIoMcqNpjSjvAq2oN5qbWVbAAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/italia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 4934,
+        "height": 3296,
+        "orient": "h",
+        "color": "#c8d8e8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAsAA4BaJQBOgCHYBXAAAP7VD7TKUP0IF71Dtek89ekEhqTBS+J3NcAcLkU46DCLzvoDgAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/italia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/italia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/italia/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/italia/loop-1280.mp4",
+        "1920": "/media/italia/loop-1920.mp4",
+        "2560": "/media/italia/loop-2560.mp4"
+      },
+      "size1280": 1693169,
+      "size1920": 6142792,
+      "size2560": 10539591,
+      "poster": {
+        "avif": "/media/italia/poster.avif",
+        "webp": "/media/italia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAkAA4BaJQBOgB6M4YMPSQAA3GpdxrOWDNRcDLvAjytZ1uc44AAA"
+    }
+  },
+  "franca": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3543,
+        "height": 2397,
+        "orient": "h",
+        "color": "#98c8d8",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJYgCdAEPBxBXnAD+5519cyMmHF6TCdd7l7/jJ6AQNoszhGNyr3gmm7BIheLRhJt4/weNQQAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto1-1920.avif"
+            },
+            {
+              "w": 3543,
+              "src": "/media/franca/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 4300,
+        "height": 3083,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAsAA4BaJYgCdAYwxuKyJBQnMgAA/kD1uwyBteODrN8yFrRdJnn0dFcZSWUdImHRbCX2QF/c/XuBtVcKV920zHnGJ60Zdahp9F9o4pJkhQYhpk9SF7ErcZgAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/franca/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 5805,
+        "height": 3870,
+        "orient": "h",
+        "color": "#082848",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAsAA4BaJQBOgCHfwvcAAP71bdr8jaye91A2P0JX1ktkPZa7nf9nHCe8bfzXREI/KvcBCMA8ctEApYAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/franca/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 5000,
+        "height": 3333,
+        "orient": "h",
+        "color": "#0868a8",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAsAA4BaJbACdAED/6dXRlLaYAD+7yowyOcfO1Y7yEbf3/jt4ScgeJBrI6TwMJ2w4qEcRWYvPCFMLSauE4TnvRr0Qs2BX2G9/j/ypxw4AAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/franca/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 2600,
+        "height": 1950,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJQBOgCHO3yvimrAA/lvvjzMi7IJT6mnFfQzSlZUUiY/9gxnGW14zqn27PyX+tUUQjUFTTfcS3OQmGBhwAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto5-1920.avif"
+            },
+            {
+              "w": 2600,
+              "src": "/media/franca/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/franca/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/franca/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/franca/loop-1280.mp4",
+        "1920": "/media/franca/loop-1920.mp4",
+        "2560": "/media/franca/loop-1920.mp4"
+      },
+      "size1280": 4891992,
+      "size1920": 10920052,
+      "size2560": 10920052,
+      "poster": {
+        "avif": "/media/franca/poster.avif",
+        "webp": "/media/franca/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkAA4BaJZQCdAEOJT5eAAD9/SSrGgTh+K5oKpMRdUNhAgL8piV0TO9ptWwVFZ1gAA=="
+    }
+  },
+  "maldivas": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 5520,
+        "height": 3680,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbACdAD5elE28AAA/uW/qpJTbxsq+CU9nfIxgAODP0A5u1pY4n3oIQs34enBongLp39HG3Bf06WWYqx8A806vqCAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/maldivas/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 4579,
+        "height": 3033,
+        "orient": "h",
+        "color": "#083868",
+        "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAgCdASoQAAsAA4BaJbACdLoAyv8ECj5r31zAGAAA/nk/o7IZQFDtRXgE7TQlewcOSCrMop3BIxWkre6QS5ACkZEqZ628LYVjtYHB5yURnbeOZwcTPVMvs7j624AA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/maldivas/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 4288,
+        "height": 2848,
+        "orient": "h",
+        "color": "#88a8c8",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJaACdADZs0uZkAgA3ZNYfbnFrx89zWFlccFAB7vMOdsK3WdeO/sjUsu9jfWYqg1xa+n3SlgAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/maldivas/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 5403,
+        "height": 3036,
+        "orient": "h",
+        "color": "#4898d8",
+        "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAkAA4BaJbACdAECl3zLcpAAAP7a1opAbE/I6/cO0swanvxVZLv7M4RXLs/1B86cP4Y8hsDF5/xCzMIpJe+721VOoIJJJ+hQAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/maldivas/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 9190,
+        "height": 5167,
+        "orient": "h",
+        "color": "#d8e8e8",
+        "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAQAgCdASoQAAkAA4BaJZACdH8AGBTRVtQAAP7zb1LSUFHF1ZmjnkOZq5leycAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/maldivas/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/maldivas/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/maldivas/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/maldivas/loop-1280.mp4",
+        "1920": "/media/maldivas/loop-1920.mp4",
+        "2560": "/media/maldivas/loop-1920.mp4"
+      },
+      "size1280": 2240587,
+      "size1920": 6371342,
+      "size2560": 6371342,
+      "poster": {
+        "avif": "/media/maldivas/poster.avif",
+        "webp": "/media/maldivas/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAgCdASoQAAkAA4BaJbACdLoAyv8D5jnQKDAykADgGkevPQTC7q04pPCpT2DYHv7W3j+Rby9OHjKRfx/35olz427mep8saMG7AAAA"
+    }
+  },
+  "suica": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 5392,
+        "height": 3593,
+        "orient": "h",
+        "color": "#e8e8e8",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJbACdADz2KdqiAAA/tqnA7FSzpqCJ+3b47kUyrzjuhMg6q/uKDji/Kx8xEK5esPVptr/pV0UUlHWo+RRGL8IBpixRrT4ZkuAC/QAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/suica/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 6064,
+        "height": 4040,
+        "orient": "h",
+        "color": "#081808",
+        "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJbACdAD6d5DN86GAAP6C2mieBhL1qLay3h4kfgph+7NvBmhkXch1s6Eypq1a/NiN+t3cP+GFh0SUAoK/ZR4Dh6OabdEVkAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/suica/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 6064,
+        "height": 4040,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJbACdAECl0cXjNBxAAD+TGaTH+LTfPzHHeqv501gs3XJArgz3kLVHlB1qN5NU2z/cTyQO5sF0GNIyojJotpwIKKGPLTBEiVYDTp66Jj2LLABDAAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/suica/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 6064,
+        "height": 4040,
+        "orient": "h",
+        "color": "#b8c8e8",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAsAA4BaJQBOgCPOmcqagXQAAP7KDjCWTkjuknPRSV2jWjtDTY2dgv01eGQ/3cfIaJkmVCyc8FI0gUF5xArG7Jms4k1JoFgt0iKxbQvliH3jAfmk7j6BRmGAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/suica/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 5990,
+        "height": 3993,
+        "orient": "h",
+        "color": "#080818",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJbACdAELz5OQl9Y4AP7xA4O8mq1aSzCzlTPnP2aelKuskZVd+S58L59R9F0LyppSjX2Vp9Ty96WxiuEAxQAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/suica/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/suica/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/suica/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 8.81,
+      "sources": {
+        "1280": "/media/suica/loop-1280.mp4",
+        "1920": "/media/suica/loop-1920.mp4",
+        "2560": "/media/suica/loop-2560.mp4"
+      },
+      "size1280": 3885236,
+      "size1920": 10402745,
+      "size2560": 16062332,
+      "poster": {
+        "avif": "/media/suica/poster.avif",
+        "webp": "/media/suica/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoQAAkAA4BaJYwCdH8AF68Ski6AAPqT4VEvOM/6sPtngbgW79c6fekR5GKeV7CAAAA="
+    }
+  },
+  "emirados": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 4608,
+        "height": 3456,
+        "orient": "h",
+        "color": "#d8b8a8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAwAA4BaJQBOgCHXbefcgAD+1uVoLvcY+rXU/QGNnHUBV4+iWuJnKYfcOFLnCujyjMYDAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/emirados/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 7008,
+        "height": 4672,
+        "orient": "h",
+        "color": "#283848",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJQBOgCHcbtSOsyAA/uxVvMQh9tkavXkGPzBe0eKsoQPqhfxOJ1IzYIsKI9q+j7W/dwqfKifza0OEzm0PT9gA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/emirados/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 5915,
+        "height": 4013,
+        "orient": "h",
+        "color": "#585868",
+        "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJYgCdAEU9smNriAA/tDjvHX+jK/V764yK6hyQ1l5h0bTGugj/hgA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/emirados/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 6000,
+        "height": 4000,
+        "orient": "h",
+        "color": "#5898c8",
+        "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJZACdGuAAszPMfCAAP6qDvvFebeRxCr8dPPnpTlazv1bvpy/xp/iumqiRtb/uJ0/YFbuTbvc2+SrAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/emirados/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3992,
+        "height": 2242,
+        "orient": "h",
+        "color": "#c89888",
+        "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAkAA4BaJQBOgCPPsU5TQrAAzZQoppA66A/vmixCeXC2wNkXbq0Ztpr3aUFRRf9iBaQ+MFrAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/emirados/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/emirados/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/emirados/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/emirados/loop-1280.mp4",
+        "1920": "/media/emirados/loop-1920.mp4",
+        "2560": "/media/emirados/loop-2560.mp4"
+      },
+      "size1280": 1826025,
+      "size1920": 5562488,
+      "size2560": 9557968,
+      "poster": {
+        "avif": "/media/emirados/poster.avif",
+        "webp": "/media/emirados/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAkAA4BaJQBOgCKUWZd89gAA/ursPjvyII3t5wv94pL3cNb0k5P0fSp2AAAA"
+    }
+  },
+  "tanzania": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 4000,
+        "height": 2500,
+        "orient": "h",
+        "color": "#c8b898",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAoAA4BaJYgCdAEekvhlAwPwAAD+r/4TqE1qMUtJ9G26W3c6dEwf/U8DjJr8Ic82E7StQWOhKRdgxSU0YgYkH0ZFgpEAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/tanzania/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 9504,
+        "height": 6336,
+        "orient": "h",
+        "color": "#b8c8c8",
+        "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsAA4BaJagCdAEfbGL00AD+3yHLzelZF4HsftCfQD7KoDqxSGjz/6KlPAE5tAAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/tanzania/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 6000,
+        "height": 4000,
+        "orient": "h",
+        "color": "#283858",
+        "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsAA4BaJYwCdAEQFNgj88IQAP7vX0PvXyo9tPluYSXhx4rfvS4x+lbdumXgcNNZT74DWpcHVkAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/tanzania/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 6000,
+        "height": 4000,
+        "orient": "h",
+        "color": "#b8b8b8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJZgCdADwQ4iLmagA8p1NfUpuoKa/wjVWfJB9tx9oMgS+vMJx0truhWuFW6IrAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/tanzania/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 5472,
+        "height": 3648,
+        "orient": "h",
+        "color": "#5898c8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAsAA4BaJbACdAB2TVAAAP6D8XxCMoyGv5yINw7KhPD6uZ8rXnLvx5+x7M5YZ3eQP8TRcZy8zC0IxqZ+8Z7oE3N4EO2ibl7HqawA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/tanzania/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/tanzania/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/tanzania/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/tanzania/loop-1280.mp4",
+        "1920": "/media/tanzania/loop-1920.mp4",
+        "2560": "/media/tanzania/loop-2560.mp4"
+      },
+      "size1280": 2162634,
+      "size1920": 7039421,
+      "size2560": 10506413,
+      "poster": {
+        "avif": "/media/tanzania/poster.avif",
+        "webp": "/media/tanzania/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAkAA4BaJaACdAEO4c7znAD+518jodgZAJPyC5ZDZOLi+R32UsgAAAA="
+    }
+  },
+  "africa-do-sul": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 9366,
+        "height": 6234,
+        "orient": "h",
+        "color": "#d8e8e8",
+        "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdADcrH5M9wAA/mtaAs+t40DtqETavbdNzqkPst2Ix0XHZhRy6vCpWt99BKhOufGokSP9sZuP0UkRhCdfvWvfkjF5jnoZp6VLaf3pOuYjAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/africa-do-sul/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3916,
+        "height": 2699,
+        "orient": "h",
+        "color": "#d8c8c8",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJQBOgCG5ZagJoAD+4iXmmvdKrCEkm6D+kJNZp1NTFv7vqHF+lsz1eh11cUSjG/lz+u9SNVuix2AjO5JZcAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/africa-do-sul/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 7728,
+        "height": 5152,
+        "orient": "h",
+        "color": "#182828",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJQBOgCKKzlBVJ1YAAM4y2IsgdEH4HwexN3fbK60FK5Tq6X4DtQenGfJvIyDqS0YSDbFojdJpJ+cVrptYwHeDsfYNTiv+hbXRLXzYfPgAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/africa-do-sul/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/africa-do-sul/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/africa-do-sul/foto3-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/africa-do-sul/loop-1280.mp4",
+        "1920": "/media/africa-do-sul/loop-1920.mp4",
+        "2560": "/media/africa-do-sul/loop-2560.mp4"
+      },
+      "size1280": 3105462,
+      "size1920": 10461719,
+      "size2560": 16207293,
+      "poster": {
+        "avif": "/media/africa-do-sul/poster.avif",
+        "webp": "/media/africa-do-sul/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAkAA4BaJZQCdAEfbnNzEcEAAP7oM3MpHnT/nzx3GymqmeZwddfI/jOhCiFQVt6vRUAb3lGZTkgA"
+    }
+  },
+  "eua": {
+    "photos": [
+      {
+        "id": "foto4",
+        "width": 6000,
+        "height": 4000,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJZwAAuPt1bCG6wAA/sqxZubaMVYOIQcBT1ePwoLV/oWMfTeUzPl7piOedzY8DBW8z1vl6288n3cZ1u0cyZC36rR4SQkDgAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/eua/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/eua/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/eua/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/eua/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/eua/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 6041,
+        "height": 3377,
+        "orient": "h",
+        "color": "#181808",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAkAA4BaJQBOjXAAW8Qs+jWhBAD+ymQ4TXdaA/RE+X4U+8x1gUtm5WZFlE3FTH+SXbha+I//BlST0k/mgL3mdYz3JvAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/eua/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/eua/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/eua/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/eua/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/eua/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 6.3,
+      "sources": {
+        "1280": "/media/eua/loop-1280.mp4",
+        "1920": "/media/eua/loop-1920.mp4",
+        "2560": "/media/eua/loop-2560.mp4"
+      },
+      "size1280": 1695090,
+      "size1920": 4045813,
+      "size2560": 6236500,
+      "poster": {
+        "avif": "/media/eua/poster.avif",
+        "webp": "/media/eua/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoQAAkAA4BaJZwAAtw3iaOAAP7sEJVbsMYxL4AWQ/0Wscgl4AA="
+    }
+  },
+  "mexico": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 4000,
+        "height": 2250,
+        "orient": "h",
+        "color": "#085888",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJbACdAEPgwmigAD+4AnAHM7GtjOWmLXdtMPhHGvwf7AiPP8KxUrH3P6MofFadsNzPuxTGRcBU4j4i3AAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/mexico/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 4000,
+        "height": 2250,
+        "orient": "h",
+        "color": "#283838",
+        "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAkAA4BaJQBOgCHo5p3+mLgAAP7I/mRpw/J1EDx2e8zHHfUMi5hWXye5bmjDJWFzZiITqcyUAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/mexico/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 4608,
+        "height": 3072,
+        "orient": "h",
+        "color": "#b8d8f8",
+        "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsAA4BaJaACdAELWnMlYe1AAP7tXAinci+zz5rd/E1dD4ZEZkaZZh9AA0r3SgBVQ4RNhWSL1m6vxuJc837nCQ+jmMur6AAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/mexico/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 4032,
+        "height": 3021,
+        "orient": "h",
+        "color": "#4878c8",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAwAA4BaJbACdAC7GEtbHAEAAP6r5fNKh6fAsNAMgiyd8Ft6yVkl0F+P3GyGkVNaAle9zMZcGYpWdpa4HwFsEA3lj4Syx77sVxiCtwB6MQNAmWphQEJ3t5iAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/mexico/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 2951,
+        "height": 2188,
+        "orient": "h",
+        "color": "#180808",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJQBOgCKV9n7v+gAA/ut066geJqSHdedzr0wzMfQoPBEynHfa2r5terZO3NQukQnbTyR8PVI1kRse2/5y1tSAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto5-1920.avif"
+            },
+            {
+              "w": 2951,
+              "src": "/media/mexico/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/mexico/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/mexico/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/mexico/loop-1280.mp4",
+        "1920": "/media/mexico/loop-1920.mp4",
+        "2560": "/media/mexico/loop-2560.mp4"
+      },
+      "size1280": 2654719,
+      "size1920": 8208299,
+      "size2560": 13461730,
+      "poster": {
+        "avif": "/media/mexico/poster.avif",
+        "webp": "/media/mexico/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAkAA4BaJQBOgCFwBNAX4AD+g/mWqllTeU2CU0FGoLF48epdvpWm1ENN8HHgFVQMASe77L0X0hXAAAA="
+    }
+  },
+  "indonesia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 8192,
+        "height": 6144,
+        "orient": "h",
+        "color": "#283828",
+        "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJbAAAtxZ+F+bAAD331IDXKa33ZS0MEXURUojpUau8LGVD/TYbEvV/O4fyqJ/tz/Z5jLPGul88/MtAZdz/Cq2sLWJryteEAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/indonesia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 8192,
+        "height": 5464,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQAAsAA4BaJbACdAEVa82YWAD4YSmcrqK4ZXohI0v22g1G3Ror58gbpSvDwh/sx1Q/fUF3PHqyo/KkqRc2JEdUFH/Y8L2cnU28NdDk61qfcfsqsITutgAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/indonesia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 4000,
+        "height": 2250,
+        "orient": "h",
+        "color": "#486878",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJQBOgB9lBWUh+kAA/U5dngy/PSJyZV+y+S3nLYzTkclFj9WbDofqgVVlaqI+3+wKnAtgP9rAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/indonesia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 6500,
+        "height": 4333,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAgCdASoQAAsAA4BaJbACdAYqDzpM6TyEW6nAAP7ieJfw13P9V/qBIP49+irsZLfMsKqhoQc4siWty6mEJV6U7V4GTsljL84aM7H0KiFeceUlHrWGdodJj5+ETNCGvJJbXlh02HU4EMTluQj/2jKWAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/indonesia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 6000,
+        "height": 4000,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAsAA4BaJaAC7AEPD9yOixaQAP7nr9E6JXY38QxvatF5VT2+B5/Vy+KmZvBl0nJKSET76RRQ1RmZyQlqcTmY4tRb0CDul0qCEQAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/indonesia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/indonesia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/indonesia/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 5.8,
+      "sources": {
+        "1280": "/media/indonesia/loop-1280.mp4",
+        "1920": "/media/indonesia/loop-1920.mp4",
+        "2560": "/media/indonesia/loop-1920.mp4"
+      },
+      "size1280": 2815130,
+      "size1920": 7111489,
+      "size2560": 7111489,
+      "poster": {
+        "avif": "/media/indonesia/poster.avif",
+        "webp": "/media/indonesia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJQBYdhorkWVs9gAA/uQ4+DnCOFZcggrn7DhwjaWFNjObYvY6zTWSFBg7HpaHmiOQ65hdHxoRsBBkks0MJgAA"
+    }
+  },
+  "portugal": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 6000,
+        "height": 3376,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAkAA4BaJQBOgCIGBKSWwAD6n65nmOyIPYEx2Rpaps8tRf9v38+aR1Vqquhp63tb2VYbi5hCAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/portugal/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3936,
+        "height": 2216,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJYgCdAD2PiFRv6wA/tS41hRRWZA/ERr00GhbtnL9txAl29Hv7u6sowuV/GIaNbAlyuWx7pnAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/portugal/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 5472,
+        "height": 3648,
+        "orient": "h",
+        "color": "#78a8d8",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJZgCdAEOYdozAAD+xeSvv64Hipl5H76lt/xJSJ7/FSt8ljr3PidBQhA2O+G/8DG39FJSj6NXQQeHK6AAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/portugal/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3648,
+        "height": 2736,
+        "orient": "h",
+        "color": "#987868",
+        "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAwAA4BaJYgCdAEO4aFAAP7wSpq7Pi8TlPwEaBX2RDy+fIX03752jEuTkGxiwQAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto4-1920.avif"
+            },
+            {
+              "w": 3648,
+              "src": "/media/portugal/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3976,
+        "height": 2982,
+        "orient": "h",
+        "color": "#b89878",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAwAA4BaJZACdADcHuWxhAAA/mFjYLT4ezGCOXoLtQlcW2EAu/O0+zoL1aODCAvG31BF0e3bMNfkzgFLRPXc6iQZdH3VB5HBcmFY3vYcYifkAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/portugal/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/portugal/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/portugal/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 8.24,
+      "sources": {
+        "1280": "/media/portugal/loop-1280.mp4",
+        "1920": "/media/portugal/loop-1920.mp4",
+        "2560": "/media/portugal/loop-2560.mp4"
+      },
+      "size1280": 2176141,
+      "size1920": 6773695,
+      "size2560": 10813837,
+      "poster": {
+        "avif": "/media/portugal/poster.avif",
+        "webp": "/media/portugal/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoQAAkAA4BaJQAAXRcOmaQA9kfHyOqM2cpTwYqmEoII5HC7OhWMVEA56gQFAAAA"
+    }
+  },
+  "marrocos": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3000,
+        "height": 2000,
+        "orient": "h",
+        "color": "#180808",
+        "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJQBOgCHfZZ4bdgAA/vd0SYgPWbsk7whGUXcacIfZi/0CNp/xLdli/sAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto1-1920.avif"
+            },
+            {
+              "w": 3000,
+              "src": "/media/marrocos/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2439,
+        "orient": "h",
+        "color": "#f8d8c8",
+        "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAoAA4BaJaACdAEWgUh0QlwAAP5oqc67CEIXokXOzy10PARqgrRPuiNfN0H8+SyNKUC5mohBcGBJRcPOS+G+nHT217dcLa3C92TTsaAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/marrocos/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 3840,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJYwCdADJlrm2JyAA/vXpxZ3hcrCrT4ZMrVxZyYhT9YhoRGs8s/Zk6KevG2NaEnHwEqqFlAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/marrocos/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3737,
+        "height": 5605,
+        "orient": "v",
+        "color": "#68b8e8",
+        "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoR3ABZRWVOK0tlnAAD3oNudhB7z6AirhdrCIHGCyYVi7FQqHSlgwSmkwL3ZLm0N+Q/LZzybkMjFpvs4y3PGM5NGQHOBSh3YrqxvHn8nTr6VQ7AIILxDzcU3biAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto4-1920.avif"
+            },
+            {
+              "w": 3737,
+              "src": "/media/marrocos/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 5760,
+        "orient": "v",
+        "color": "#181818",
+        "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JQBYdsWrWpib0GIzVuOB0YAD++5Lzd0ZcBd9r1D0/RFueKT9veEDRkSN359PDMkLrqh03yt69C9LnfPU1JMoX4izwne9/I/i9ro0r7Y03abCHxJEYaIqcIawFVBqrCXZnYtAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/marrocos/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/marrocos/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/marrocos/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 6.97,
+      "sources": {
+        "1280": "/media/marrocos/loop-1280.mp4",
+        "1920": "/media/marrocos/loop-1920.mp4",
+        "2560": "/media/marrocos/loop-2560.mp4"
+      },
+      "size1280": 2594082,
+      "size1920": 6560237,
+      "size2560": 10913750,
+      "poster": {
+        "avif": "/media/marrocos/poster.avif",
+        "webp": "/media/marrocos/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAA4BaJZQBTAAssEpWzAD+9otf0ucb7ZDxhtd9RtL65NY3/4j+vBOl8z9jHITXsXsB+GDIpKouGtqS6GYbL4AxXQlgAAA="
+    }
+  },
+  "polinesia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#e8e8e8",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJbACdAEUqJxU23AA/fzEjyED4czWWjwoHbG7dFK9ZJ9yoq7jHeAYYwUDsd3SK7BV4JYrvdL8XHNKL33vlDeazBS4WNVfZOhhh9mAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/polinesia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2160,
+        "orient": "h",
+        "color": "#98b8d8",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAQCdASoQAAkAA4BaJbACdABV2sAA/Hk3p4xkcxoH5HzhejPuGikHVbfSeLnBzfnQUXCjN2w0uaOK55+Y43kzC4x01KwevRdLcAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/polinesia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JagCo9CBSrZknUFZA/IAA9kOrFLfE3ffOm+AzlS/26tF5Ks5DAkyUaoOogbBR2NdbNsbbwZX4xa5yHdy0aYGjSLXxW5Za1VJogs82l3Ua8TUE6mjOyF6WyjfC6vTQWC3e0loxYifhklUrdwqJsSYAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto3-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/polinesia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2160,
+        "orient": "h",
+        "color": "#b8e8f8",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJagCdADZe/0jkADOM1/5vYvu+iz4ydPrWQJNLCVyu5DpuNEn29J8JnHzxjUIMt5QQFxFGB1kjnWRJAAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/polinesia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3630,
+        "height": 5445,
+        "orient": "v",
+        "color": "#086898",
+        "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoRwACm20S1vx8iFkyQA/p5x9XSfOVlJ1P5NJH40B1kj7oDRLS2eHuwSNN/TkcLNFvIjITTIJe/bqmZPCM5FxhnMTdyNp87AYhFLx5ZvA2XEm/ACFMU0oUqgMoWauder5p7zUvfFpZVv7+J/4PFnN//peSQAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto5-1920.avif"
+            },
+            {
+              "w": 3630,
+              "src": "/media/polinesia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/polinesia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/polinesia/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/polinesia/loop-1280.mp4",
+        "1920": "/media/polinesia/loop-1920.mp4",
+        "2560": "/media/polinesia/loop-2560.mp4"
+      },
+      "size1280": 4176900,
+      "size1920": 10898653,
+      "size2560": 16935039,
+      "poster": {
+        "avif": "/media/polinesia/poster.avif",
+        "webp": "/media/polinesia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAkAA4BaJZgCdAEQcXaV5oIAAM4KUHT+jTuupjWpVWAVJHi+FSq+CFTh1apybnPvEqr7ywLsX4AA"
+    }
+  },
+  "seicheles": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2492,
+        "orient": "h",
+        "color": "#5898d8",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAoAA4BaJbACdADdQTTUXdwA/tG1f6/JaNopJMTVM4knzhP0FjE4pKCR2PmgeMr7IFqfgOC4/t9LQCcGuOqNmG/n2I3JgAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/seicheles/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 2180,
+        "height": 3872,
+        "orient": "v",
+        "color": "#d8d8c8",
+        "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JbACdL1yVhOUKWDD3A0XTWb8gAPm3vwPcxyq+wcetxRYhq/xuNaxxO5Q7uVkTO5MsAHWcj47Dg5f8tVJ2+RwutUIp75w0UN95vk4FxnO/p+tLZbQPJ8wzl9voCdN6mKR091UkT2n3/zHv5yE5Aq2Z2iDJ+3EZcwG+sLWVyd94vUZ97frS+Tr/jk1JOIInX04aE0AA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto2-1920.avif"
+            },
+            {
+              "w": 2180,
+              "src": "/media/seicheles/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 2977,
+        "height": 3970,
+        "orient": "v",
+        "color": "#4878a8",
+        "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCsABl3WcjH99r1NTNIAMs0DnOePMS/gfcbHz4hVEzrYf5poat2daErjuyTxgrxK7TbFQsnymvN+8ZXAku7v72FhgyVkEXQZ3+PXJsWA9/wq0uSiUkOgnl6p+jrxleNExrreBMQ3kwOGYAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto3-1920.avif"
+            },
+            {
+              "w": 2977,
+              "src": "/media/seicheles/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2558,
+        "orient": "h",
+        "color": "#6898d8",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJaACdADtCw7LQUwAAN4A/zwX1Zgj0LcH3d2P/txsgBe11mL+XjgWAeM+ABdhWVbkVLtt3X939oT7A/oecM9bLVIZx8NST6Qw5UAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/seicheles/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2505,
+        "orient": "h",
+        "color": "#3868b8",
+        "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAoAA4BaJbACdEf/gfS796G5QADymOxdzffh5ysdVJg8nv+41NyaHyIwdXcP9u66u578b3hNba4ZHXzVyOvscNYybo051QgAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/seicheles/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/seicheles/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/seicheles/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/seicheles/loop-1280.mp4",
+        "1920": "/media/seicheles/loop-1920.mp4",
+        "2560": "/media/seicheles/loop-2560.mp4"
+      },
+      "size1280": 4891189,
+      "size1920": 10893954,
+      "size2560": 16597693,
+      "poster": {
+        "avif": "/media/seicheles/poster.avif",
+        "webp": "/media/seicheles/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAkAA4BaJQBdgCK4bJ4OefyBgAD+6+bKfHWdkR5zcLsn9UTByZ2nRT/9PdOGFWYaokIBpZXTt4Kfmf8sYbLVEAA="
+    }
+  },
+  "islandia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3000,
+        "height": 2000,
+        "orient": "h",
+        "color": "#282808",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAsAA4BaJbACdAB4d7awAP7NZ3dtLrB62eBsehtiV5J7EhLzNBd5XN6BZsJ+jbeAVgoSwETrAKP6KlaJuBqOh2rRNnN2kAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto1-1920.avif"
+            },
+            {
+              "w": 3000,
+              "src": "/media/islandia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3000,
+        "height": 2000,
+        "orient": "h",
+        "color": "#383828",
+        "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJaACdAELW8pFQAD+5ay4XIHJjROVEML8am6Vw1uGwFBOOoeoUKMbwyEncI7UQ7yifUS9ILvV1DFwQAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto2-1920.avif"
+            },
+            {
+              "w": 3000,
+              "src": "/media/islandia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 2558,
+        "orient": "h",
+        "color": "#083848",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJbACdAEWnzB0NsuAAP68ODa0A3gsYVPzphzL4OCXYWbV7ch0GDF9R4ZxxKqL3eRnGuvWD6/moL4BeVX7j9l3yB5S/9q8FW4WOboAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/islandia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2161,
+        "orient": "h",
+        "color": "#78a8c8",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoQAAkAA4BaJZACdACzElAAAPKlTh5aJKv85HnCuB+KwDGr/BfTVGTlJQ7GEoxbnC3jTgWn+0G7+/9IMttofUoChjscaAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/islandia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3000,
+        "height": 2001,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbAC7ADdrtqIVwAA/vd9E3Smc/lfey4UBYlAFFznUk2J1zaRiUyBatDkDhDCXKdCqSrNLpOvo4fE8m//CimnfBAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto5-1920.avif"
+            },
+            {
+              "w": 3000,
+              "src": "/media/islandia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto5-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto6",
+        "width": 3840,
+        "height": 5760,
+        "orient": "v",
+        "color": "#98a8b8",
+        "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoQABgAPu1krU6ppaSiMAgBMB2JYwCdACHWa9Mo482tOAD+UV7O39TGCFx+mJ3PHNQ8mhe1OMPtwsQH+RG/KWhKzQV67NUybfWRtmukO6bRM+Ea4q2kSEfbhesrygD0qM8SAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto6-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto6-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/islandia/foto6-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/islandia/foto6-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/islandia/foto6-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/islandia/loop-1280.mp4",
+        "1920": "/media/islandia/loop-1920.mp4",
+        "2560": "/media/islandia/loop-2560.mp4"
+      },
+      "size1280": 4245652,
+      "size1920": 10734198,
+      "size2560": 16696443,
+      "poster": {
+        "avif": "/media/islandia/poster.avif",
+        "webp": "/media/islandia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAkAA4BaJQBOgCHem2pcOQAA/HkS14TCyhWwOCP2ojv+TFLzYaYrUXFhgx3yVfmhlXYAAAA="
+    }
+  },
+  "noruega": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#98c8e8",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAwAA4BaJbACdAD1ZaxKK7QAAP5hZGGyqDi5Ux7JPE39S1slCJyMrmdg+Sqyk17WdGKpbb8fwz/xWjdi93D8PETy5Y6GTyz5K+yIFsvqNaYdAGeAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noruega/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 6824,
+        "orient": "v",
+        "color": "#a8b8d8",
+        "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoQABwAPu1kqk4ppaQiMAgBMB2JZACdMoADSOwqAelao+QAAP6ui+aBHxTiBQaPlAIvmdwVjPqOpuUQezCxe/wGfX9AFIHmOH6kqJLfu7m0lxpuKqIt33gXbhFQYVNfWYv4t6kXnAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noruega/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#78b8e8",
+        "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwBACdASoQABUAPu1iqU2ppaQiMAgBMB2JbACdMoRwN5WAYR1368wt9gO6QAD+UTfKgJLt5b0goRCREUyn+HugVrBs5HG0KShtf7CZvhCbVhzPigD5stEEQ+NuTHEp898QRJBekM5gAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto3-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/noruega/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 2448,
+        "height": 3264,
+        "orient": "v",
+        "color": "#1888c8",
+        "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoQABUAPu1iqk2ppaQiMAgBMB2JbACdMoR3ACnc+/1f1cYZgQQAAP52EzOY8lByq6biQMGq7GUKcQzrlNuR0dp9tkby+5Rb8f678P6OVPgIPtJYaIB4WcOyl7ACF2/+SMzU59CKKPCjzghbYiLlZWU5Q7nf6X2mwvkxGAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto4-1920.avif"
+            },
+            {
+              "w": 2448,
+              "src": "/media/noruega/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#181818",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAwAA4BaJYwAD4/Gy7zwAP7hq+c5D7Hop3vjjAs2YfPZCu2Q1aO1vzbKGz6htgUTxy8e1fakX2vzS/j51kR9bBI5CeIB6GHcPp4s3lB9tgAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noruega/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noruega/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noruega/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/noruega/loop-1280.mp4",
+        "1920": "/media/noruega/loop-1920.mp4",
+        "2560": "/media/noruega/loop-1920.mp4"
+      },
+      "size1280": 2844992,
+      "size1920": 7309633,
+      "size2560": 7309633,
+      "poster": {
+        "avif": "/media/noruega/poster.avif",
+        "webp": "/media/noruega/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoQAAkAA4BaJZwAApmWPoAA/o+snSvRZGJtaVZXtU1q9rTW/Dg2Y6ad+JTLaLBbfnQHhAAA"
+    }
+  },
+  "peru": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#e8d8d8",
+        "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJQBOj+ADMmIdKJ6oawAA/sYHWdZM4mhDQeznvb4Qw3nIN65Eot8qFjeQCrzrXJrsPo8MspSgYVeQH3uWoBtNDAeKyKFHzaI3yJ5rh8LO8mx0p8ikIAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/peru/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#084878",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJagCdAYulwm33UZoQAD9U88m8ZFTAeVS2PE0wLT/VMACwkeHeQu2h3Sl3yArnZP2L9EAV8xTnzER0/Fw3IdC8rcXwrX8nW05Wo79fgAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/peru/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 5760,
+        "orient": "v",
+        "color": "#282828",
+        "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdMoMljEmjgsOE+Z76L8hP0AD+14qdnZcx+r+APODkVw0xpn86YZJBCliT++Tfa5+9TzvHgw4MKMcbh0Wr7ExPHfJmzaMU1lEs+ShlMFLx8nsBXpSmnSYL5xsqtn1O3s4x4lTwSB/t2y5+WwALMWyIFMRoK62GFrAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/peru/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#0898f8",
+        "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJbACdGuAAtMbSTgAAMtHCmzNM9atQDwDSK8kFlgWDefvjI2f1KFib3JD8jOeyRyBS9bslU4eNyT94b4W5qF7yqGlvlIfN8kA+hgetMt/AAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/peru/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3675,
+        "height": 5512,
+        "orient": "v",
+        "color": "#b8b8c8",
+        "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JYwC7ACHlAjafGg6omidRYSgAAP6MOEW1AY0DJXv4F47YGRoJvNLZLZCJ+DPbWi+SocsXMyOeNFEbt2BIWVP1kpYUVDZ9OJExpwAQTIigUXJJ6jkiu8aEZLVhAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto5-1920.avif"
+            },
+            {
+              "w": 3675,
+              "src": "/media/peru/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/peru/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/peru/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 6.37,
+      "sources": {
+        "1280": "/media/peru/loop-1280.mp4",
+        "1920": "/media/peru/loop-1920.mp4",
+        "2560": "/media/peru/loop-2560.mp4"
+      },
+      "size1280": 3002654,
+      "size1920": 7910531,
+      "size2560": 12220582,
+      "poster": {
+        "avif": "/media/peru/poster.avif",
+        "webp": "/media/peru/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAkAA4BaJQBOgCKq4Ln+MAAA/eO2brwb3lELlaoMNBTgrAGwHmKrFHWqk99gVSHkFwAA"
+    }
+  },
+  "argentina": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2160,
+        "orient": "h",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAkAA4BaJQBOiP/wPWIwrtLIwAD+mle9G2Pdlf/swWyt0Lt+nc0X2RlSv00odg1LiVDsbII9oZ5UCQ2yAT8s/y6f3sGNAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/argentina/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2543,
+        "orient": "h",
+        "color": "#588898",
+        "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAsAA4BaJbACdAEfcFEB+TjRcAD+7az8c6U57XtuVPsjdvgDazdYeHPIdgoIvwjI65m5Z0KTaSMyPDu/OqEAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/argentina/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 2977,
+        "height": 3969,
+        "orient": "v",
+        "color": "#788898",
+        "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZgCdABdC2N+snNW7BMYIAP5pEAqB+lZCruOhZKvtuBlRBQaTGHcncR2oiHRFcvm++t9PxSfJriHRkG8bIS/xzpr62GkVl1IVLFE3A1f8j6jroDc7VyV76AA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto3-1920.avif"
+            },
+            {
+              "w": 2977,
+              "src": "/media/argentina/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 3860,
+        "orient": "v",
+        "color": "#385878",
+        "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQABAAA4BaJYwCdH8AF/pbbBbgAP4ngn1/KKlfeWPefV3H+IEvoY3dO7i63WfMpIJJbx7/IiK29yPgX1r0ljNiHfcGNWgA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/argentina/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3000,
+        "height": 4496,
+        "orient": "v",
+        "color": "#b8c8d8",
+        "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3BtAA4dumpi503D4AAP5b7kq97BX5B8Mntq4fZacvCwPItkajCxaNihEOuG5n5uQNOBvLFrDd/K2Dbwt1WlhkZIhJfRk0YpHFouBCPZbo6nuy1C8qWsOBUy3OaGvBLS7X4k6D8bED/HmRg8b25SoV8fWhsmehnqAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto5-1920.avif"
+            },
+            {
+              "w": 3000,
+              "src": "/media/argentina/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto5-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto6",
+        "width": 3840,
+        "height": 2562,
+        "orient": "h",
+        "color": "#a8b8c8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAsAA4BaJZgCdEf/geVaSwIAAP34LI8S/eef2Te5QhYeX7Bld/CGUyev8cJET3C0YxtAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto6-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto6-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/argentina/foto6-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/argentina/foto6-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/argentina/foto6-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/argentina/loop-1280.mp4",
+        "1920": "/media/argentina/loop-1920.mp4",
+        "2560": "/media/argentina/loop-2560.mp4"
+      },
+      "size1280": 3096156,
+      "size1920": 9372152,
+      "size2560": 14803710,
+      "poster": {
+        "avif": "/media/argentina/poster.avif",
+        "webp": "/media/argentina/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAkAA4BaJQBOgB6Xdc2Bza0AAPa0735jStBuE2Kr93aklN+nyYWGoiPp2pbr7TGMVWVYuw/KhT5ZB4AAAA=="
+    }
+  },
+  "amazonia": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2558,
+        "orient": "h",
+        "color": "#f8f8e8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJYgCdAEegUv2FvL2UAD33iZzSEdMedkomRv0hDRKzJH3R39ahMROefcSgUBQw0eox3Oo01gaPiQytBuycjLoI7q7KAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/amazonia/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3072,
+        "height": 4096,
+        "orient": "v",
+        "color": "#e8f8f8",
+        "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JZQC06CHZhrr8gIvyHBAAAP7vvp8p71hhbMSzbnVBQjSm7lsx7a2MA4cCHpHZH4e7hqEs/vSmBU3dt5Znj+naI+e3BGKLgBtwb2i1uIxfCbU1MYR3ni+gwAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto2-1920.avif"
+            },
+            {
+              "w": 3072,
+              "src": "/media/amazonia/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3277,
+        "height": 4096,
+        "orient": "v",
+        "color": "#181818",
+        "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoQABQAPu1iqk2ppaQiMAgBMB2JYwCw7CHT94wgB6MhJzKiAAD+7Xjuw+pA8o+oLE7RgjsoNCGpmRLzqhaMMKs62hh6tloDFQNAOgE1BJCjyDdX52ZcoZqf6+4f1T3gMoMR0X6vLizb0dt9LqptJgAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto3-1920.avif"
+            },
+            {
+              "w": 3277,
+              "src": "/media/amazonia/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#98c8d8",
+        "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoQABUAPu1iqk2ppaQiMAgBMB2JZgCdMoMrZEml1WVoIYqBE70AAP5Sw2g1Hz3JR+VsLHPkIYQs3E695GC9h5MG7yATA7alOKzMdE9r9b7EJOcNCl+gmqoU4JS+pV1lv4dTEjpJjlHSlPQsMxmo/1O0AAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto4-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/amazonia/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 5116,
+        "orient": "v",
+        "color": "#989878",
+        "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQAAKrstgK7fpPbJSgOugAP7L1dktYHuOwZN0oTGusWVv/AhkqrTo28w+55/wRfGB+iS13c/GzEMO7VynTeiFkuqYlKIWFzbD3rTXaqmjUItjbcWM8AAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/amazonia/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/amazonia/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/amazonia/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/amazonia/loop-1280.mp4",
+        "1920": "/media/amazonia/loop-1920.mp4",
+        "2560": "/media/amazonia/loop-2560.mp4"
+      },
+      "size1280": 1252859,
+      "size1920": 4607569,
+      "size2560": 8168703,
+      "poster": {
+        "avif": "/media/amazonia/poster.avif",
+        "webp": "/media/amazonia/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkAA4BaJYwCdAEXfNnoAAD+j4TQZ1eRX82nyNBdoymKERNkgCd9QNjxXTaJhAAAAA=="
+    }
+  },
+  "foz": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#b8c8c8",
+        "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJaACdAEUpWGQiLGxgAD947lSea8xnKHr4cgFDelSQm7FhjhM+vIgLbfG3sgDBnZZq4E09ATXsSyyiLwi8GKiLYX+hX6tAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/foz/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 5760,
+        "orient": "v",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdAYxEsVjbRXFdsAikGdYkQADN/c+rxSX2P4MBvHOnS7rg9jlp6dVXL8K8bGHsptDj964GIPYCoO5AJw40s0sPXyMLIpX1pxRxrycJECVMq5e78j291KfOudX70+2RdQHOCkruIqRafC6qX3k643UfF5ykNvE+CowBDosgE245p3MAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/foz/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAsAA4BaJQBdgMX6uhDpXESL8OAA/uiKoVBVrzsRHbNvYIz/FIqBr49YLtG/w4Bb+UFZ1FqKcUHkdli2BPG71UXZAiKotE3Q4rAN5de/5/hHfnzU4bhTrgAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/foz/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#181818",
+        "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdH8At6sirLVN1F65KNbWAAM3sfItUHg8QhfDc6A0r7P54ST2B1TSDKv2qRJFvaEUFwDqxZWMGDy76bHEeUZoYxBRIwZHlZcTLGixVbWTEzgvrb+IG9PEmqesczgB5ptZ5OzfniF3dz1CuynZ15l9AITtBSD8VGeoo3YAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto4-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/foz/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3456,
+        "height": 5184,
+        "orient": "v",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JZwABHutaVUDds4ghkR0LQAD+/i7H7R72N0oNQK9CS4oijSp1SwTOIZXQ8qjRHAN9vz/kbDhtAXWiThhiSDfGEEcAzqVj/tWRas9fgCZ14FEzwYgMODHhOGU1b2qY8eGgkgQcR84AAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto5-1920.avif"
+            },
+            {
+              "w": 3456,
+              "src": "/media/foz/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/foz/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/foz/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/foz/loop-1280.mp4",
+        "1920": "/media/foz/loop-1920.mp4",
+        "2560": "/media/foz/loop-2560.mp4"
+      },
+      "size1280": 3457649,
+      "size1920": 9460609,
+      "size2560": 15086567,
+      "poster": {
+        "avif": "/media/foz/poster.avif",
+        "webp": "/media/foz/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAkAA4BaJZQCdAD8GfPusswAAPsj6FLbLg7+cDunm5lJqlmTYXTBfa9Pl+sD3aOKY///77OY3xfvdataXY/apBDgAA=="
+    }
+  },
+  "jericoacoara": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 2592,
+        "height": 1944,
+        "orient": "h",
+        "color": "#d8b868",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAwAA4BaJbACdAEfbbcHq0swAP7ItMiSdaD99b+cxhLQ7uLCkpD/VUVUX2uOt6x+t/D3pw6YSZj6SP4AAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto1-1920.avif"
+            },
+            {
+              "w": 2592,
+              "src": "/media/jericoacoara/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#4888c8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAwAA4BaJaACdGuAAs5mj06ijADLRCBnfvvTSEZ+lMEG5KSKC6E75AN4KMN07HeaTBkLzDtvfwEWaH71Au/MVIJXnKjVigqgAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/jericoacoara/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#384858",
+        "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsAA4BaJZQCdAEPQxIGAAD+46dfuQVT7Nf3HxwEyAulJYIMs3vhgr0oAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/jericoacoara/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#d8e8f8",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAwAA4BaJZAC7AEOt57vwAD+9yYlUb5ADNcFsyWYnOynauak/s5SjA4ng4rw3VCp4UjiYAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/jericoacoara/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3672,
+        "height": 4896,
+        "orient": "v",
+        "color": "#5878b8",
+        "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCw7A7HrIKiMJpdreAA/p5wvsJlG9Tp6qljEg4u1gI5FvkeF0tvI7B1mNles1DRo8/o5jUlmcT96He0N7DSrJ7vnBC6kaWY9Ox+kgJnG+gAAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto5-1920.avif"
+            },
+            {
+              "w": 3672,
+              "src": "/media/jericoacoara/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/jericoacoara/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/jericoacoara/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lencois": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2157,
+        "orient": "h",
+        "color": "#e8d8d8",
+        "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAkAA4BaJaACdAEVVtZgvYgA/u2cKlFw8sP+1SWvvdb5a7HrDnwtkDkXQUsklS5TK0AA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/lencois/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 4800,
+        "orient": "v",
+        "color": "#b8b8a8",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JQBUehDouqBuzKfAAymxGnF25xob5Wt9pS98WyPUFqVwxT1l86tLExsgeZ1BOB5xIAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/lencois/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 2561,
+        "orient": "h",
+        "color": "#88b8e8",
+        "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJagCdAD0rzNdRAAA/oPNBXJ/QwGbeXUylodqZJuvn0wtUI1zx8m+tXrA/xg9oqeAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/lencois/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2160,
+        "orient": "h",
+        "color": "#283838",
+        "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAkAA4BaJQBYdiHn2FpmAAD+mrUjDoHDgeHiSBhtuC7oDeJAJXi1ESAyUuC5yeri9N0AAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/lencois/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#d8b888",
+        "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdH8ABmDMiEgDgAP5S2Fz6ST6tHlYtGBnCPmWRoSNMF6btqNUB6PqcVtBbinfEvO2jxOlo4Nj7kDnLvlB9ZIm0sCL8AAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto5-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/lencois/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/lencois/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/lencois/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/lencois/loop-1280.mp4",
+        "1920": "/media/lencois/loop-1920.mp4",
+        "2560": "/media/lencois/loop-1920.mp4"
+      },
+      "size1280": 2012665,
+      "size1920": 9274317,
+      "size2560": 9274317,
+      "poster": {
+        "avif": "/media/lencois/poster.avif",
+        "webp": "/media/lencois/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkAA4BaJYwCdAEen9HsqIAA/ow0WqX9dIc2eZYWdWsKtq1Y0I6HiRAAAA=="
+    }
+  },
+  "noronha": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#c8d8e8",
+        "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAQCdASoQAAsAA4BaJbACdADyT0AAAP7WJcd5VSa6uKbL6kRm9vLmcou+Ba15B4X4LezDaw3E0qkMNwJ/orgB4BCWFerZpzZt5Qj8eNDAIQwTHshK9cGIPQeEzdX+fBcSwAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noronha/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#385888",
+        "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JagCxG1AAv36m7V264o5AAAD8sd/4QN365Ol/E8Lyb4IIKM8TdKT5pF/DMIQpduHa3KgAOriAC17NinOq0VR7G7R14ghNks7ZnZHgS321lwylUiDVeRFp99oEYDHchv4G13PFOKeXmALy5i6D/ZB3wRYAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto2-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/noronha/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#88b8e8",
+        "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoR3AkgBhRaX3rMreSwMUAD+07Qwnozz1YxD7mbp5NvvXIw9y+J29B9BB2JngXu3m5zhkswWOSn5ieRpeZQt5BJGzO+pQA33HilrBl7/JjU0x6+Nx9mXvI/Ytf9hJ+r3RZYyD59InGrdT/5ho0H3xxV5E25je2dzhbogAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto3-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/noronha/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#98d8f8",
+        "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJbACdAEQZpvStoAA/u2VLRpRXpw6ssPAoButVYFVBRWRWM/eYkLoENLORDphXczQMsXu/wlJd71cluS3+6zshi3ieMQtguWtXuRnAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noronha/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#78a8e8",
+        "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJbACdADdSPtw3se/WADOOYKZdKgOgKkg7NZSObXmddHUnkBcuXUMzeoi552zisujUcgRZf0ITx1toOfoZoIo80BsxMXYAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/noronha/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/noronha/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/noronha/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/noronha/loop-1280.mp4",
+        "1920": "/media/noronha/loop-1920.mp4",
+        "2560": "/media/noronha/loop-2560.mp4"
+      },
+      "size1280": 2210159,
+      "size1920": 6645745,
+      "size2560": 11322157,
+      "poster": {
+        "avif": "/media/noronha/poster.avif",
+        "webp": "/media/noronha/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAkAA4BaJbACdAD0ssnPwoAA/NEobFbbDgR0nDH6RiqSy66XTbNnbFLTayFdYgAowS6oryAYmKAA"
+    }
+  },
+  "pantanal": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2400,
+        "orient": "h",
+        "color": "#181818",
+        "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAoAA4BaJZgAAud7foGKAAD+vAkN/h25zhBgtUZSWQXztIiVZ4hkUtmLEI10+6fZD/62yc7AvA/gAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/pantanal/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 2543,
+        "orient": "h",
+        "color": "#f8f8f8",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdAC9VSFN5uhAAMlkRhMRC7uxDnarFiv6go7ofM9lvGHVBBxPpxSH8AWfX/o6BgnfZewWE67nFXgJCB25luHhi8sU6T7RCx/ymEsAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/pantanal/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#4888b8",
+        "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAwAA4BaJbACdABsmLSAAP0R1AK63qBqFI0EOD42FTI/739HIi6Z8XVuT+BVzV9p9Ctz6b4LesnGAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto3-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/pantanal/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 2816,
+        "height": 2160,
+        "orient": "h",
+        "color": "#686858",
+        "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAwAA4BaJQBOgCHhO6WAbAjAAP7AeljtMqkMfKc+q9ZsclU0sboMFARyIQuFK0GoTWv6Nh2SF+PERPwoAybloRNoAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto4-1920.avif"
+            },
+            {
+              "w": 2816,
+              "src": "/media/pantanal/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#c8e8f8",
+        "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJYgCdAEPRBcIjnUQAP7teRoALwydu7qcFlS0/IoKpEbvIriSijHZ0KfUHp+NLKzxq3YpvBVdB6fF+q3IryrIAAA=",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/pantanal/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/pantanal/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/pantanal/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "rio": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3840,
+        "height": 2563,
+        "orient": "h",
+        "color": "#b8c8e8",
+        "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAsAA4BaJagCdAEP/NnIfiAAAP7VFpajSWMXVudzeB4wXDcn48MoaoOUv+yUrFieYEA/7xZfksMrwpUr1t/s2wBmjW/huw/IAAAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto1-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/rio/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3840,
+        "height": 1947,
+        "orient": "h",
+        "color": "#4888d8",
+        "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAgCdASoQAAgAA4BaJbACdLoAAzqYlkDoewAA8plYAPd8GkXrj3S0R1y6E9VGnI+P5FSEiJXxsprmeMZOPygMcrRwAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto2-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/rio/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 2795,
+        "height": 3681,
+        "orient": "v",
+        "color": "#788888",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoQABUAPu1kqk4ppaQiMAgBMB2JYwC7ABLvqCVtOsP9AADpNiIGcL8DcIDy1D6padsPMGkxliKYlNttVoRRiSSKA6WKdbZQf0flo0MHKEDn8AAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto3-1920.avif"
+            },
+            {
+              "w": 2795,
+              "src": "/media/rio/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 2505,
+        "height": 3341,
+        "orient": "v",
+        "color": "#384848",
+        "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoQABUAPu1iqk2ppaQiMAgBMB2JQBYdhDvfuLZoL/B0Xblb1AD+1oQkRFiXZktVbqEyryyUaIAAv+RfASpiAtJIlmVBu6R6FHqrwSVTSQMObO+qTPgo4sF6MMAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto4-1920.avif"
+            },
+            {
+              "w": 2505,
+              "src": "/media/rio/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2880,
+        "orient": "h",
+        "color": "#d8e8f8",
+        "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAwAA4BaJYgCdAEORjxxj4AA/u2yRpte85jnTrG81T67lGx9/viPOMocqAHOFJlwqEVmKXgT4Ym3OPO9zkI9ih1Ff/C/2S+R0ut3bEY4lQAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/rio/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/rio/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/rio/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ],
+    "video": {
+      "duration": 9,
+      "sources": {
+        "1280": "/media/rio/loop-1280.mp4",
+        "1920": "/media/rio/loop-1920.mp4",
+        "2560": "/media/rio/loop-2560.mp4"
+      },
+      "size1280": 1801887,
+      "size1920": 5850854,
+      "size2560": 9663767,
+      "poster": {
+        "avif": "/media/rio/poster.avif",
+        "webp": "/media/rio/poster.webp"
+      },
+      "posterBlur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoQAAkAA4BaJZQC7ADc+/m8gAD+vFbvsa4AuvUnJaPjhXTBaB48WaogfdfIVhzbSAA="
+    }
+  },
+  "trancoso": {
+    "photos": [
+      {
+        "id": "foto1",
+        "width": 3686,
+        "height": 2765,
+        "orient": "h",
+        "color": "#181808",
+        "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAwAA4BaJagCdADcpqocNZAA/ok4d1pdvof+Kl6dr2905GWFJb+LTTLjhyZ9qT/nZ4NcSQAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto1-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto1-1920.avif"
+            },
+            {
+              "w": 3686,
+              "src": "/media/trancoso/foto1-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto1-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto1-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto2",
+        "width": 3024,
+        "height": 4032,
+        "orient": "v",
+        "color": "#e8d8b8",
+        "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoQABUAPu1iqU2ppaQiMAgBMB2JaACdL1yBpCa992TV+lh0+wdgAAD+cWn/xGITSQ/YOy0woD6CQuFUFUsZ7WK7sEw+1y3wWSh8vGnblN9k3MEUHqnDt93MiOwdHO+AAWrOTiH4PQwFYUv0xM4qp9loYihUT+QaO29R5y1cCW12G7eQAh2Wr3wrcuFF8sAA",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto2-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto2-1920.avif"
+            },
+            {
+              "w": 3024,
+              "src": "/media/trancoso/foto2-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto2-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto2-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto3",
+        "width": 2914,
+        "height": 3886,
+        "orient": "v",
+        "color": "#080808",
+        "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbAC7MoMYD8AAvAQgRQprdsG3vYQAAP5EKLMSfeYcaXIRFJ7iXWiTouFwdd1giFyYdVjM3syHNDPby4G+3qrurPqXAGyf0PjoxLjLQsihNxr62fX38p/Q1qv7kB/HbTpnYyK/DS1QqsCyVnqUUJ3LDjb0C+Ks0LzuenWfvO/5gpEZYoBFH53ZsuxX65oupR/pM1Wqn/J1L13qa9QAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto3-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto3-1920.avif"
+            },
+            {
+              "w": 2914,
+              "src": "/media/trancoso/foto3-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto3-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto3-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto4",
+        "width": 3840,
+        "height": 5760,
+        "orient": "v",
+        "color": "#3888b8",
+        "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JbACdMoRiu3AAsk2N/dYYAPnWCeAeDFAkgIInvt7nIqKC/QE+6LboiP/XgSp4Ges+SKka7be7G8btcMQjLG+8KgAAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto4-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto4-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/trancoso/foto4-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto4-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto4-1920.webp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "foto5",
+        "width": 3840,
+        "height": 2560,
+        "orient": "h",
+        "color": "#b8a898",
+        "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsAA4BaJYwCdAD0J5WAAAD+sKr7wpnHnlsfaj2Jj5sgI0LemNaWhEGAAA==",
+        "srcs": {
+          "avif": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto5-960.avif"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto5-1920.avif"
+            },
+            {
+              "w": 3840,
+              "src": "/media/trancoso/foto5-3840.avif"
+            }
+          ],
+          "webp": [
+            {
+              "w": 960,
+              "src": "/media/trancoso/foto5-960.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/media/trancoso/foto5-1920.webp"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

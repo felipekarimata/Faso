@@ -1,0 +1,233 @@
+.page {
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+  padding: clamp(48px, 8vh, 96px) var(--gutter-x);
+  display: grid;
+  gap: clamp(72px, 12vh, 140px);
+}
+.header {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.header .t-lead,
+.page .t-small,
+.page .t-body {
+  color: var(--color-ink-muted);
+}
+.mono {
+  width: 96px;
+  fill: var(--color-olive-700);
+  flex: none;
+}
+.block {
+  display: grid;
+  gap: 32px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 32px;
+}
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: var(--grid-gap);
+}
+.swatch {
+  display: grid;
+  gap: 10px;
+}
+.chip {
+  height: 132px;
+  border-radius: 6px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: inset 0 0 0 1px rgb(50 31 22 / 0.08);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+}
+.types {
+  display: grid;
+}
+.typeRow {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 24px;
+  align-items: baseline;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.typeRow .t-label {
+  color: var(--color-ink-muted);
+}
+.space {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px;
+}
+.spaceItem {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+.spaceItem i {
+  display: block;
+  background: var(--color-sage-300);
+}
+.shapes {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.archDemo {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--arch);
+  overflow: hidden;
+}
+.archDemo picture {
+  position: absolute;
+  inset: 0;
+}
+.shapeText {
+  display: grid;
+  gap: 14px;
+}
+.components {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: center;
+}
+.btnFill,
+.btnLine,
+.btnOnDark {
+  height: 54px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-weight: 400;
+}
+.btnFill {
+  background: var(--color-olive-700);
+  color: var(--color-sand-50);
+}
+.btnLine {
+  border: 1px solid var(--color-olive-700);
+  color: var(--color-olive-700);
+}
+.dark {
+  background: var(--color-olive-900);
+  padding: 24px;
+  border-radius: 6px;
+}
+.btnOnDark {
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+}
+.fact {
+  display: grid;
+  gap: 6px;
+}
+.fact .t-label {
+  color: var(--color-ink-muted);
+}
+.fact b {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+}
+.bubbles {
+  display: grid;
+  gap: 8px;
+  width: 320px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #ece5d8;
+}
+.in,
+.fix {
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-earth-800);
+}
+.in {
+  background: #fff;
+  justify-self: start;
+}
+.fix {
+  background: var(--color-sage-300);
+  justify-self: end;
+  color: var(--color-olive-950);
+}
+.paper {
+  width: 300px;
+  padding: 28px;
+  background: linear-gradient(160deg, #f3f0e6, #e8e3d3);
+  box-shadow: var(--shadow-paper);
+  border-radius: 6px;
+  display: grid;
+  gap: 14px;
+}
+.paper .t-label {
+  color: var(--color-ink-muted);
+}
+.motion {
+  display: grid;
+  gap: 18px;
+}
+.easeRow {
+  display: grid;
+  grid-template-columns: 120px 1fr 260px;
+  gap: 24px;
+  align-items: center;
+}
+.easeTrack {
+  height: 2px;
+  background: var(--color-line);
+  position: relative;
+}
+.easeTrack i {
+  position: absolute;
+  top: -5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-olive-700);
+  animation: go 2.4s infinite alternate;
+}
+@keyframes go {
+  to {
+    left: calc(100% - 12px);
+  }
+}
+.foot {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+.logo {
+  width: 260px;
+  fill: var(--color-olive-700);
+}
+.page code {
+  font-size: 0.85em;
+  background: var(--color-sand-100);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+@media (max-width: 52rem) {
+  .typeRow,
+  .shapes,
+  .easeRow {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

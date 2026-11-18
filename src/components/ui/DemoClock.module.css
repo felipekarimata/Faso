@@ -1,0 +1,48 @@
+.demo {
+  position: fixed;
+  left: clamp(12px, 2.4vw, 32px);
+  bottom: clamp(16px, 3vh, 32px);
+  z-index: 46;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  max-width: calc(100vw - 96px);
+  padding: 8px 10px 8px 16px;
+  border-radius: 18px;
+  background: rgb(36 20 13 / 0.72);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--color-sand-50);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  box-shadow: 0 10px 30px rgb(20 12 8 / 0.3);
+}
+.now b {
+  font-weight: 500;
+}
+.months {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.months button,
+.today {
+  padding: 5px 7px;
+  border-radius: 8px;
+  color: rgb(238 236 227 / 0.75);
+  font-size: 0.72rem;
+  transition: background 0.2s, color 0.2s;
+}
+.months button:hover,
+.today:hover {
+  background: rgb(238 236 227 / 0.14);
+  color: var(--color-sand-50);
+}
+.months .on {
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+}
+.today {
+  border: 1px solid rgb(238 236 227 / 0.35);
+}

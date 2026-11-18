@@ -1,0 +1,72 @@
+.footer {
+  position: relative;
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+  padding: clamp(80px, 14vh, 140px) var(--gutter-x) 32px;
+  padding-bottom: max(32px, calc(env(safe-area-inset-bottom) + 96px));
+  display: grid;
+  gap: clamp(56px, 9vh, 96px);
+}
+.top {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+}
+.logo {
+  width: clamp(200px, 26vw, 320px);
+  height: auto;
+  fill: var(--color-olive-700);
+}
+.sig {
+  color: var(--color-ink-muted);
+}
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  border-top: 1px solid var(--color-line);
+  padding-top: 32px;
+}
+.cols :global(.t-label) {
+  color: var(--color-ink-muted);
+  margin-bottom: 8px;
+}
+.cols a {
+  font-family: var(--font-serif);
+  font-size: var(--fs-h2);
+  color: var(--color-olive-700);
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.6s var(--ease-out-expo);
+}
+.cols a:hover {
+  background-size: 100% 1px;
+}
+.base {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  font-size: 0.8125rem;
+  color: var(--color-ink-muted);
+}
+.base a {
+  color: inherit;
+}
+.music {
+  margin-left: auto;
+  font-size: 0.75rem;
+  text-decoration: none;
+  opacity: 0.7;
+}
+.credit {
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+@media (max-width: 52rem) {
+  .cols {
+    grid-template-columns: 1fr;
+  }
+  .music {
+    margin-left: 0;
+  }
+}

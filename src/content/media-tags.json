@@ -1,0 +1,1300 @@
+{
+  "_doc": "Escrito olhando cada foto. spot = índice do ponto do destino (0,1,2) ou null. time = dia | fim-de-tarde | noite. role = hero | arch | detail. note = dúvida para confirmar com a FASO. videoSpot = ponto ilustrado pelo vídeo quando não há foto.",
+  "grecia": {
+    "foto1": {
+      "spot": 0,
+      "time": "fim-de-tarde",
+      "role": "hero",
+      "alt": {
+        "pt": "Pôr do sol sobre a caldeira de Santorini, com um navio ao longe",
+        "en": "Sunset over the Santorini caldera, a ship in the distance"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Escada branca de Santorini com vista para a caldeira",
+        "en": "A white Santorini stairway overlooking the caldera"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Cúpula azul sobre o mar da caldeira",
+        "en": "A blue dome above the caldera sea"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Barcos de pesca no porto antigo de Míconos",
+        "en": "Fishing boats in the old harbour of Mykonos"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "detail",
+      "note": "Parece o porto antigo de Míconos; confirmar.",
+      "alt": {
+        "pt": "Cais de casas brancas na luz do fim de tarde",
+        "en": "A quay of white houses in the late light"
+      }
+    }
+  },
+  "japao": {
+    "foto1": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Beco de lanternas em Kyoto",
+        "en": "A lantern lane in Kyoto"
+      }
+    },
+    "foto2": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Placas de madeira com caligrafia japonesa",
+        "en": "Wooden plaques with Japanese calligraphy"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "note": "Foto de outono; a janela do Japão é na época das cerejeiras.",
+      "alt": {
+        "pt": "Templo de Kyoto entre bordos vermelhos",
+        "en": "A Kyoto temple among red maples"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "note": "Torii de pedra na praia; confirmar se é Naoshima.",
+      "alt": {
+        "pt": "Torii de pedra numa praia do Mar Interior",
+        "en": "A stone torii on an Inland Sea beach"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "hero",
+      "note": "Praia com promontório; confirmar se é Naoshima.",
+      "alt": {
+        "pt": "Praia calma diante de um promontório verde",
+        "en": "A calm beach beneath a green headland"
+      }
+    }
+  },
+  "italia": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Amalfi vista do mar, sob as montanhas",
+        "en": "Amalfi seen from the sea, beneath the mountains"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Falésia sobre o mar azul da costa",
+        "en": "A cliff above the blue coastal sea"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Casas na encosta sobre o Tirreno",
+        "en": "Houses on the hillside above the Tyrrhenian"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Ciprestes em fila até uma casa de fazenda na Toscana",
+        "en": "A line of cypresses leading to a Tuscan farmhouse"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Colinas e vinhedos da Toscana",
+        "en": "Tuscan hills and vineyards"
+      }
+    }
+  },
+  "franca": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Campo de lavanda na Provence",
+        "en": "A lavender field in Provence"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Gordes, vila de pedra no Luberon",
+        "en": "Gordes, a stone village in the Luberon"
+      }
+    },
+    "foto3": {
+      "spot": 2,
+      "time": "noite",
+      "role": "detail",
+      "alt": {
+        "pt": "Paris iluminada à noite",
+        "en": "Paris lit at night"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "noite",
+      "role": "arch",
+      "alt": {
+        "pt": "A Ópera de Paris na hora azul",
+        "en": "The Paris Opera at blue hour"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Paris vista do alto, sobre o Champ de Mars",
+        "en": "Paris from above, over the Champ de Mars"
+      }
+    }
+  },
+  "maldivas": {
+    "foto1": {
+      "spot": null,
+      "time": "fim-de-tarde",
+      "role": "detail",
+      "alt": {
+        "pt": "Píer de madeira no pôr do sol das Maldivas",
+        "en": "A wooden pier at a Maldives sunset"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Os atóis vistos do hidroavião",
+        "en": "The atolls seen from the seaplane"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Píer sobre a água turquesa",
+        "en": "A jetty over turquoise water"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Praia de areia branca entre palmeiras",
+        "en": "A white sand beach among palms"
+      }
+    },
+    "foto5": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Vilas sobre a água no horizonte do atol",
+        "en": "Overwater villas on the atoll horizon"
+      }
+    }
+  },
+  "suica": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Barcos a remo no lago de St. Moritz",
+        "en": "Rowing boats on Lake St. Moritz"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Margem do lago com St. Moritz ao fundo",
+        "en": "The lakeshore with St. Moritz behind"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Caminho em Zermatt com o Matterhorn ao fundo",
+        "en": "A Zermatt path with the Matterhorn behind"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Lago entre pinheiros diante do Matterhorn",
+        "en": "A lake among pines before the Matterhorn"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "noite",
+      "role": "hero",
+      "alt": {
+        "pt": "Zermatt iluminada na neve, sob o Matterhorn",
+        "en": "Zermatt lit in the snow, beneath the Matterhorn"
+      }
+    }
+  },
+  "emirados": {
+    "foto1": {
+      "spot": null,
+      "time": "fim-de-tarde",
+      "role": "detail",
+      "alt": {
+        "pt": "Iates diante do horizonte de Dubai",
+        "en": "Yachts before the Dubai skyline"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "noite",
+      "role": "hero",
+      "alt": {
+        "pt": "Dubai Marina iluminada à noite",
+        "en": "Dubai Marina lit at night"
+      }
+    },
+    "foto3": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "O Burj Al Arab sob um céu de nuvens",
+        "en": "The Burj Al Arab beneath a cloudy sky"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Uma pessoa caminha sobre as dunas",
+        "en": "A figure walking on the dunes"
+      }
+    },
+    "foto5": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Estrada reta atravessando o deserto",
+        "en": "A straight road across the desert"
+      }
+    }
+  },
+  "tanzania": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Gnus e zebras juntos na savana",
+        "en": "Wildebeest and zebra together on the savannah"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Um gnu sozinho na planície verde",
+        "en": "A lone wildebeest on the green plain"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Gnu diante de uma encosta escura",
+        "en": "A wildebeest before a dark ridge"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Praia de areia branca em Zanzibar",
+        "en": "A white sand beach in Zanzibar"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Mar turquesa e casas de palha em Zanzibar",
+        "en": "Turquoise sea and thatched houses in Zanzibar"
+      }
+    }
+  },
+  "africa-do-sul": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "A Table Mountain sob nuvens",
+        "en": "Table Mountain beneath the clouds"
+      }
+    },
+    "foto2": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "A Cidade do Cabo e a baía vistas do alto",
+        "en": "Cape Town and the bay from above"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Os Doze Apóstolos sobre Camps Bay",
+        "en": "The Twelve Apostles above Camps Bay"
+      }
+    }
+  },
+  "eua": {
+    "videoSpot": 2,
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Manhattan vista entre os cabos da Ponte do Brooklyn",
+        "en": "Manhattan seen through the Brooklyn Bridge cables"
+      }
+    },
+    "foto5": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Central Park no outono, entre os prédios de Manhattan",
+        "en": "Central Park in autumn among Manhattan's towers"
+      }
+    }
+  },
+  "mexico": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "El Arco de Los Cabos visto do alto",
+        "en": "El Arco in Los Cabos from above"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "fim-de-tarde",
+      "role": "detail",
+      "alt": {
+        "pt": "A baía de Cabo San Lucas vista do alto",
+        "en": "Cabo San Lucas bay from above"
+      }
+    },
+    "foto3": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Vegetação costeira diante do mar turquesa",
+        "en": "Coastal plants before a turquoise sea"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Praia de Tulum com a ruína maia sobre a rocha",
+        "en": "Tulum beach with the Mayan ruin on the rock"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Ruína maia de Tulum entre agaves",
+        "en": "A Tulum Mayan ruin among agaves"
+      }
+    }
+  },
+  "indonesia": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Terraços de arroz em Bali entre palmeiras",
+        "en": "Bali rice terraces among palms"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Pequeno altar de pedra num arrozal alagado",
+        "en": "A small stone shrine in a flooded rice field"
+      }
+    },
+    "foto3": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "note": "Falésias vistas do alto; não identifiquei se é Bali ou Sumba.",
+      "alt": {
+        "pt": "Falésias verdes sobre o mar",
+        "en": "Green cliffs above the sea"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Casas tradicionais de telhado alto em Sumba",
+        "en": "Traditional high roofed houses in Sumba"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Colinas de Sumba com um cavalo pastando",
+        "en": "Sumba hills with a grazing horse"
+      }
+    }
+  },
+  "portugal": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "O Vale do Douro com vinhedos em socalcos",
+        "en": "The Douro Valley with terraced vineyards"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Quinta branca à beira do Douro",
+        "en": "A white quinta on the Douro riverbank"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O rio Douro entre as encostas",
+        "en": "The Douro river between the slopes"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "Praia longa com pegadas na areia",
+        "en": "A long beach with footprints in the sand"
+      }
+    },
+    "foto5": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "note": "Falésias da costa alentejana; não é Comporta, que é plana. Não usar com a legenda de Comporta.",
+      "alt": {
+        "pt": "Praia entre falésias na costa de Portugal",
+        "en": "A beach between cliffs on the Portuguese coast"
+      }
+    }
+  },
+  "lencois": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Lagoa de água transparente entre dunas brancas",
+        "en": "A clear lagoon between white dunes"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Lagoa verde ao pé de uma duna",
+        "en": "A green lagoon at the foot of a dune"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Dunas brancas e uma lagoa sob o céu azul",
+        "en": "White dunes and a lagoon under a blue sky"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "fim-de-tarde",
+      "role": "hero",
+      "alt": {
+        "pt": "As dunas e lagoas vistas do alto ao pôr do sol",
+        "en": "The dunes and lagoons from above at sunset"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "Duna e lagoa em Atins ao pôr do sol",
+        "en": "A dune and lagoon in Atins at sunset"
+      }
+    }
+  },
+  "noronha": {
+    "foto1": {
+      "spot": 1,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "O Morro Dois Irmãos sobre a água turquesa",
+        "en": "Dois Irmãos Hill above turquoise water"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Os Dois Irmãos vistos da costa",
+        "en": "The Dois Irmãos seen from the coast"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "As piscinas de pedra da Baía dos Porcos",
+        "en": "The rock pools of Baía dos Porcos"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "O Morro do Pico sobre a praia",
+        "en": "Morro do Pico above the beach"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O Morro do Pico entre a vegetação",
+        "en": "Morro do Pico among the greenery"
+      }
+    }
+  },
+  "jericoacoara": {
+    "foto1": {
+      "spot": 0,
+      "time": "fim-de-tarde",
+      "role": "hero",
+      "alt": {
+        "pt": "Barcos na maré baixa diante da Duna do Pôr do Sol",
+        "en": "Boats at low tide before Sunset Dune"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "A Pedra Furada sobre o mar",
+        "en": "Pedra Furada above the sea"
+      }
+    },
+    "foto3": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Um jipe atravessando as dunas",
+        "en": "A jeep crossing the dunes"
+      }
+    },
+    "foto4": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Cactos na costa diante do Atlântico",
+        "en": "Cacti on the coast above the Atlantic"
+      }
+    },
+    "foto5": {
+      "spot": null,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Rochas na praia do Parque Nacional de Jericoacoara",
+        "en": "Rocks on the beach in Jericoacoara National Park"
+      }
+    }
+  },
+  "pantanal": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Onça-pintada entre a vegetação em Porto Jofre",
+        "en": "A jaguar in the vegetation at Porto Jofre"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Jacaré à beira da água no Pantanal",
+        "en": "A caiman at the water's edge in the Pantanal"
+      }
+    },
+    "foto3": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Tucano-toco sob o céu azul",
+        "en": "A toco toucan under a blue sky"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Jacaré saltando da água em Poconé",
+        "en": "A caiman leaping from the water in Poconé"
+      }
+    },
+    "foto5": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Jacaré descansando na margem do rio",
+        "en": "A caiman resting on the riverbank"
+      }
+    }
+  },
+  "rio": {
+    "foto1": {
+      "spot": 2,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "O Rio visto do alto, com o Pão de Açúcar e a baía",
+        "en": "Rio from above, with Sugarloaf and the bay"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O Pão de Açúcar e um veleiro na baía",
+        "en": "Sugarloaf and a sailboat on the bay"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "O Pão de Açúcar refletido na água ao entardecer",
+        "en": "Sugarloaf reflected in the water at dusk"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "O Cristo Redentor sobre o Corcovado",
+        "en": "Christ the Redeemer on Corcovado"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "A Guanabara e o Pão de Açúcar vistos do alto",
+        "en": "Guanabara Bay and Sugarloaf from above"
+      }
+    }
+  },
+  "trancoso": {
+    "foto1": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "hero",
+      "alt": {
+        "pt": "A costa de Trancoso vista do alto ao entardecer",
+        "en": "The Trancoso coast from above at dusk"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "A igreja branca do Quadrado",
+        "en": "The white church of the Quadrado"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Casa rosa e mesas sob as árvores, em Trancoso",
+        "en": "A pink house and tables beneath the trees, in Trancoso"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Água rasa e transparente na praia",
+        "en": "Shallow clear water on the beach"
+      }
+    },
+    "foto5": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Praia de Trancoso com coqueiros",
+        "en": "A Trancoso beach with palm trees"
+      }
+    }
+  },
+  "amazonia": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Praias de areia branca do Rio Negro, em Barcelos",
+        "en": "White sand beaches of the Rio Negro, in Barcelos"
+      }
+    },
+    "foto2": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "O rio e as ilhas de floresta vistos do alto",
+        "en": "The river and forest islands from above"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Bancos de areia e floresta ao longo do rio",
+        "en": "Sandbanks and forest along the river"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Uma árvore dentro do rio, na floresta alagada",
+        "en": "A tree standing in the river, in the flooded forest"
+      }
+    },
+    "foto5": {
+      "spot": null,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Igarapé no meio da floresta, no Pará",
+        "en": "A forest stream in Pará"
+      }
+    }
+  },
+  "foz": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "As cataratas do Iguaçu do lado brasileiro",
+        "en": "Iguaçu Falls from the Brazilian side"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "As quedas entre a mata, do lado brasileiro",
+        "en": "The falls among the forest, Brazilian side"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "As quedas do lado argentino",
+        "en": "The falls on the Argentine side"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Queda com arco-íris, do lado argentino",
+        "en": "A fall with a rainbow, Argentine side"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "A passarela sobre as quedas, do lado brasileiro",
+        "en": "The walkway above the falls, Brazilian side"
+      }
+    }
+  },
+  "polinesia": {
+    "foto1": {
+      "spot": 1,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Praia de areia branca diante do Monte Otemanu",
+        "en": "A white sand beach before Mount Otemanu"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "A lagoa de Bora Bora vista do alto",
+        "en": "Bora Bora's lagoon from above"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "O Monte Otemanu visto da margem",
+        "en": "Mount Otemanu seen from the shore"
+      }
+    },
+    "foto4": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Bangalôs sobre a água e as montanhas",
+        "en": "Overwater bungalows and the mountains"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Bangalôs sobre a lagoa turquesa",
+        "en": "Bungalows above the turquoise lagoon"
+      }
+    }
+  },
+  "marrocos": {
+    "foto1": {
+      "spot": 0,
+      "time": "noite",
+      "role": "hero",
+      "alt": {
+        "pt": "A praça Jemaa el-Fna à noite, com a Koutoubia ao fundo",
+        "en": "Jemaa el-Fna square at night, with the Koutoubia behind"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Um souk de Marrakech, com tapetes e lanternas",
+        "en": "A Marrakech souk with rugs and lanterns"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Viela do souk cortada pela luz",
+        "en": "A souk alley cut by light"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Pátio e fonte do Palácio da Bahia",
+        "en": "Courtyard and fountain of the Bahia Palace"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "Os telhados de Marrakech e a Koutoubia",
+        "en": "Marrakech rooftops and the Koutoubia"
+      }
+    }
+  },
+  "seicheles": {
+    "foto1": {
+      "spot": 1,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Rochas de granito e água turquesa em La Digue",
+        "en": "Granite boulders and turquoise water on La Digue"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Os blocos de granito de Anse Source d'Argent",
+        "en": "The granite boulders of Anse Source d'Argent"
+      }
+    },
+    "foto3": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Rochas e areia branca em Anse Source d'Argent",
+        "en": "Boulders and white sand at Anse Source d'Argent"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Praia de La Digue entre rochas e palmeiras",
+        "en": "A La Digue beach between boulders and palms"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O mar azul e a costa verde de La Digue",
+        "en": "The blue sea and green coast of La Digue"
+      }
+    },
+    "videoSpot": 2
+  },
+  "islandia": {
+    "foto1": {
+      "spot": 0,
+      "time": "noite",
+      "role": "hero",
+      "alt": {
+        "pt": "Aurora boreal sobre a paisagem de inverno",
+        "en": "The northern lights above the winter landscape"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "noite",
+      "role": "detail",
+      "alt": {
+        "pt": "Aurora boreal sobre as montanhas",
+        "en": "The northern lights above the mountains"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "fim-de-tarde",
+      "role": "hero",
+      "alt": {
+        "pt": "Iceberg em Jökulsárlón ao pôr do sol",
+        "en": "An iceberg in Jökulsárlón at sunset"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Icebergs azuis em Jökulsárlón",
+        "en": "Blue icebergs in Jökulsárlón"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "noite",
+      "role": "detail",
+      "alt": {
+        "pt": "Aurora sobre o Kirkjufell e a cachoeira congelada",
+        "en": "The aurora above Kirkjufell and the frozen waterfall"
+      }
+    },
+    "foto6": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Gelo flutuando na lagoa glacial",
+        "en": "Ice floating in the glacier lagoon"
+      }
+    }
+  },
+  "noruega": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Reine e os fiordes de Lofoten vistos do alto",
+        "en": "Reine and the Lofoten fjords from above"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "O Reinefjord entre montanhas",
+        "en": "The Reinefjord between mountains"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Cabanas vermelhas de pescadores à beira da água",
+        "en": "Red fishermen's cabins by the water"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Vila de Lofoten diante das montanhas",
+        "en": "A Lofoten village before the mountains"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "fim-de-tarde",
+      "role": "detail",
+      "alt": {
+        "pt": "Hamnøy sob a neve",
+        "en": "Hamnøy under snow"
+      }
+    }
+  },
+  "peru": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Machu Picchu entre as nuvens",
+        "en": "Machu Picchu among the clouds"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "A cidadela de Machu Picchu sob o céu azul",
+        "en": "The Machu Picchu citadel under a blue sky"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "fim-de-tarde",
+      "role": "arch",
+      "alt": {
+        "pt": "O Huayna Picchu ao entardecer",
+        "en": "Huayna Picchu at dusk"
+      }
+    },
+    "foto4": {
+      "spot": 1,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "Machu Picchu e o Huayna Picchu",
+        "en": "Machu Picchu and Huayna Picchu"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Os terraços de pedra de Machu Picchu",
+        "en": "The stone terraces of Machu Picchu"
+      }
+    }
+  },
+  "argentina": {
+    "foto1": {
+      "spot": 0,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "O glaciar Perito Moreno diante dos Andes",
+        "en": "The Perito Moreno glacier before the Andes"
+      }
+    },
+    "foto2": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O Perito Moreno e o lago",
+        "en": "Perito Moreno and the lake"
+      }
+    },
+    "foto3": {
+      "spot": 1,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "O paredão de gelo do Perito Moreno",
+        "en": "The ice wall of Perito Moreno"
+      }
+    },
+    "foto4": {
+      "spot": 0,
+      "time": "dia",
+      "role": "detail",
+      "alt": {
+        "pt": "O glaciar visto do alto, entre montanhas",
+        "en": "The glacier from above, between mountains"
+      }
+    },
+    "foto5": {
+      "spot": 2,
+      "time": "dia",
+      "role": "hero",
+      "alt": {
+        "pt": "Vinhedos em Tunuyán, Mendoza, diante dos Andes",
+        "en": "Vineyards in Tunuyán, Mendoza, before the Andes"
+      }
+    },
+    "foto6": {
+      "spot": 2,
+      "time": "dia",
+      "role": "arch",
+      "alt": {
+        "pt": "Vinhedos de Mendoza com os Andes ao fundo",
+        "en": "Mendoza vineyards with the Andes behind"
+      }
+    }
+  }
+}

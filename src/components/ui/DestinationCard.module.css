@@ -1,0 +1,68 @@
+.card {
+  display: grid;
+  gap: 16px;
+  text-align: left;
+  color: inherit;
+  width: 100%;
+}
+.arch {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4.2;
+  border-radius: var(--arch);
+  overflow: hidden;
+  isolation: isolate;
+  background: rgb(238 236 227 / 0.12);
+  transition: transform 1s var(--ease-out-expo), box-shadow 1s var(--ease-out-expo);
+}
+.lg .arch {
+  aspect-ratio: 3 / 3.8;
+}
+.media {
+  position: absolute !important;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 1.4s var(--ease-out-expo), filter 1s;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card:hover .media,
+.card:focus-visible .media,
+.active .media {
+  transform: scale(1.06);
+}
+.card:hover .arch,
+.active .arch {
+  transform: translateY(-6px);
+}
+.meta {
+  display: grid;
+  gap: 4px;
+}
+.region {
+  opacity: 0.72;
+}
+.why {
+  opacity: 0.72;
+  max-width: 30ch;
+}
+.name {
+  transition: color 0.6s;
+}
+.progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--color-sand-50);
+  transform-origin: left;
+  animation: fill var(--film-dur, 5s) linear both;
+}
+@keyframes fill {
+  from { transform: scaleX(0); }
+}

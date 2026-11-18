@@ -1,0 +1,178 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 56px 16px clamp(24px, 4vh, 48px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: rgb(30 38 20 / 0.62);
+  backdrop-filter: blur(10px) saturate(0.9);
+  -webkit-backdrop-filter: blur(10px) saturate(0.9);
+  visibility: hidden;
+}
+/* papel de carta: algodão com fibra, borda deckle e sombra de mesa */
+.paper {
+  position: relative;
+  width: min(100%, 620px);
+  margin: auto;
+  padding: clamp(48px, 7vh, 72px) clamp(28px, 6vw, 72px) clamp(40px, 6vh, 60px);
+  color: #3a2c22;
+  background:
+    radial-gradient(120% 80% at 20% 0%, rgb(255 255 255 / 0.55), transparent 60%),
+    radial-gradient(90% 70% at 100% 100%, rgb(160 130 90 / 0.14), transparent 60%),
+    repeating-linear-gradient(0deg, rgb(120 96 64 / 0.025) 0 1px, transparent 1px 3px),
+    #f4efe4;
+  border-radius: 3px;
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 0.6) inset,
+    0 40px 80px -30px rgb(20 14 8 / 0.65),
+    0 12px 24px -12px rgb(20 14 8 / 0.4);
+  transform-origin: 50% 80%;
+}
+.paper::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgb(74 90 52 / 0.22);
+  pointer-events: none;
+}
+.close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transition: background var(--dur-2);
+}
+.close:hover {
+  background: rgb(74 90 52 / 0.08);
+}
+.close span,
+.close span::after {
+  width: 16px;
+  height: 1px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+.close span::after {
+  content: "";
+  display: block;
+  transform: rotate(90deg);
+}
+.seal {
+  position: absolute;
+  top: -34px;
+  left: 50%;
+  margin-left: -34px;
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #6b2f22, #4a1d14 60%, #36140d);
+  box-shadow: inset 0 2px 6px rgb(255 255 255 / 0.18), inset 0 -4px 10px rgb(0 0 0 / 0.35), 0 6px 14px -4px rgb(36 20 13 / 0.55);
+}
+.sealMono {
+  width: 34px;
+  height: auto;
+  fill: rgb(238 214 190 / 0.55);
+}
+.label {
+  text-align: center;
+  color: var(--color-olive-700);
+  margin-bottom: clamp(24px, 4vh, 40px);
+}
+.greet {
+  font-family: var(--font-script);
+  font-size: clamp(2rem, 4.6vw, 2.6rem);
+  line-height: 1.1;
+  color: #2f3d22;
+  margin-bottom: 18px;
+}
+.p {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 1.8vw, 1.22rem);
+  line-height: 1.7;
+  margin-bottom: 16px;
+  text-wrap: pretty;
+}
+/* a primeira frase é a que fica: maior, em itálico */
+.drop {
+  font-size: clamp(1.5rem, 3vw, 1.95rem);
+  line-height: 1.3;
+  font-style: italic;
+  color: #2f3d22;
+  margin-bottom: 22px;
+  text-wrap: balance;
+}
+.closing {
+  font-family: var(--font-serif);
+  font-style: italic;
+  margin-top: 26px;
+}
+/* as assinaturas: tinta escura, escritas da esquerda para a direita */
+.signs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 28px;
+  margin-top: 6px;
+}
+.signer {
+  display: grid;
+  gap: 2px;
+}
+.sign {
+  display: block;
+  font-family: var(--font-script);
+  font-size: clamp(2.8rem, 7vw, 3.8rem);
+  line-height: 1.25;
+  color: #1f2b4a;
+  margin-left: -4px;
+  transform: rotate(-4deg);
+  transform-origin: left center;
+  white-space: nowrap;
+}
+.who {
+  color: var(--color-ink-muted);
+  font-size: 0.62rem;
+}
+.role {
+  margin-top: 18px;
+  color: var(--color-olive-700);
+  padding-top: 10px;
+  border-top: 1px solid rgb(74 90 52 / 0.25);
+  display: inline-block;
+}
+.motto {
+  margin-top: clamp(28px, 4vh, 40px);
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-olive-700);
+}
+.cta {
+  display: flex;
+  width: fit-content;
+  margin: 22px auto 0;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: var(--color-olive-700);
+  color: var(--color-sand-50);
+  font-size: 0.9375rem;
+  transition: background var(--dur-2);
+}
+.cta:hover {
+  background: var(--color-olive-900, #2f3d22);
+}
+.line,
+.after {
+  visibility: hidden;
+}

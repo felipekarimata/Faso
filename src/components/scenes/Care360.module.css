@@ -1,0 +1,219 @@
+.scene {
+  position: relative;
+  padding: clamp(110px, 16vh, 170px) var(--gutter-x) clamp(60px, 10vh, 110px);
+  color: var(--color-sand-50);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(40px, 6vw, 110px);
+  align-items: start;
+}
+.media {
+  height: 100%;
+}
+.sticky {
+  position: sticky;
+  top: clamp(150px, 19vh, 180px);
+  display: grid;
+  gap: 16px;
+}
+.arch {
+  position: relative;
+  width: 100%;
+  height: min(60vh, 600px);
+  border-radius: var(--arch);
+  overflow: hidden;
+  overflow: clip;
+  background: rgb(238 236 227 / 0.06);
+}
+.pic {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity 0.9s var(--ease-out-expo), transform 2.4s var(--ease-out-expo);
+}
+.pic.on {
+  opacity: 1;
+  transform: scale(1);
+}
+.pic picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.palette {
+  position: absolute;
+  inset: 0;
+}
+.meter {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-serif);
+}
+.meter b {
+  font-weight: 500;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.meter span {
+  color: rgb(238 236 227 / 0.55);
+}
+.meter i {
+  height: 1px;
+  margin-left: 8px;
+  background: linear-gradient(90deg, var(--color-sand-50) calc(var(--p) * 100%), rgb(238 236 227 / 0.2) 0);
+  transition: background 0.6s;
+}
+.cap {
+  color: rgb(238 236 227 / 0.66);
+  font-style: italic;
+}
+.list {
+  display: grid;
+  gap: clamp(28px, 5vh, 56px);
+}
+.head {
+  display: grid;
+  gap: 14px;
+}
+.head :global(.t-label) {
+  color: var(--color-sage-300);
+}
+.head h2 {
+  max-width: 14ch;
+  text-wrap: balance;
+}
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 18vh;
+}
+.item {
+  display: grid;
+  grid-template-columns: 3.2em minmax(0, 1fr);
+  gap: 16px;
+  padding: clamp(18px, 3.4vh, 30px) 0;
+  border-top: 1px solid rgb(238 236 227 / 0.16);
+  opacity: 0.32;
+  transition: opacity 0.6s var(--ease-out-expo);
+}
+.item.cur {
+  opacity: 1;
+}
+.n {
+  padding-top: 0.5em;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--color-sage-300);
+}
+.title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  line-height: 1.15;
+  transition: transform 0.6s var(--ease-out-expo);
+}
+.cur .title {
+  transform: translateX(6px);
+}
+.line {
+  margin-top: 6px;
+  color: rgb(238 236 227 / 0.8);
+  max-width: 40ch;
+}
+
+.mob {
+  display: none;
+}
+@media (max-width: 52rem) {
+  .scene {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  /* celular: some a coluna da foto e a lista; entra o carrossel */
+  .media,
+  .items {
+    display: none;
+  }
+  .mob {
+    display: grid;
+    gap: 18px;
+  }
+  .strip {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: calc(var(--gutter-x) * -1);
+  }
+  .strip::-webkit-scrollbar {
+    display: none;
+  }
+  .slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    padding-inline: var(--gutter-x);
+    display: grid;
+    gap: 8px;
+    align-content: start;
+  }
+  .slideArch {
+    position: relative;
+    height: 46svh;
+    border-radius: var(--arch);
+    overflow: hidden;
+    overflow: clip;
+    margin-bottom: 12px;
+    background: rgb(238 236 227 / 0.06);
+  }
+  .slideArch picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .slide .n {
+    padding-top: 0;
+  }
+  .mobNav {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 10px;
+  }
+  .arrow {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgb(238 236 227 / 0.4);
+    color: var(--color-sand-50);
+    display: grid;
+    place-items: center;
+    transition: opacity 0.3s;
+  }
+  .arrow:disabled {
+    opacity: 0.3;
+  }
+  .arrow svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+  }
+  .sticky {
+    position: relative;
+    top: 0;
+  }
+  .arch {
+    height: 52svh;
+  }
+  .items {
+    padding-bottom: 0;
+  }
+  .item {
+    opacity: 1;
+  }
+}

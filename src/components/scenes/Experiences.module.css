@@ -1,0 +1,263 @@
+.scene {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: clamp(16px, 3vh, 36px);
+  padding: clamp(92px, 12vh, 120px) 0 clamp(70px, 10vh, 110px);
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+}
+.ghost {
+  position: absolute;
+  left: 0;
+  bottom: -0.12em;
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(9rem, 26vw, 26rem);
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(67 84 44 / 0.16);
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+.head {
+  position: relative;
+  z-index: 2;
+  margin-inline: var(--gutter-x);
+  display: grid;
+  gap: 10px;
+  max-width: 34rem;
+}
+.head :global(.t-label),
+.head :global(.t-lead) {
+  color: var(--color-ink-muted);
+}
+/* faixa abaixo do título: as janelas cabem nela e nunca sobem sobre o texto */
+.rail {
+  position: relative;
+  container-type: size;
+  min-height: 0;
+}
+/* trilho: a primeira janela começa centralizada, a última termina centralizada.
+   Largura limitada pela altura livre: arco (4,1/3 da largura) + legenda (~170px). */
+.track {
+  --w: min(24vw, calc((100cqh - 128px) / 1.37));
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(48px, 6vw, 110px);
+  padding-inline: calc(50vw - var(--w) / 2);
+  width: max-content;
+  will-change: transform;
+}
+.item {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  width: var(--w);
+  transform-origin: 50% 85%;
+}
+.wide {
+  width: var(--w);
+}
+.arch {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4.1;
+  border-radius: var(--arch);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--color-sand-200);
+}
+.parallax {
+  position: absolute;
+  inset: 0 -12%;
+  transition: transform 1.2s var(--ease-out-expo);
+}
+.arch:hover .parallax {
+  transform: scale(1.04);
+}
+/* legenda um pouco mais larga que o arco: o nome cabe em até duas linhas */
+.cap {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+  margin-inline: calc(var(--w) * -0.2);
+}
+.cap h3 {
+  font-size: clamp(1.25rem, 1.8vw, 1.9rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.n {
+  color: var(--color-ink-muted);
+}
+.cap :global(.t-small) {
+  color: var(--color-ink-muted);
+}
+@media (max-width: 52rem) {
+  .scene {
+    padding-bottom: clamp(84px, 12svh, 120px);
+  }
+  .track {
+    --w: min(62vw, calc((100cqh - 128px) / 1.37));
+  }
+  .head {
+    max-width: none;
+  }
+  .ghost {
+    font-size: 46vw;
+    bottom: auto;
+    top: 38%;
+  }
+}
+@media (max-height: 760px) and (min-width: 52rem) {
+  .head :global(.t-lead) {
+    display: none;
+  }
+}
+
+/* ---------- lightbox ---------- */
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+}
+.lbMedia {
+  position: fixed;
+  overflow: hidden;
+  background: var(--color-olive-950);
+}
+.lbScrim {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim);
+}
+.lbCap {
+  position: absolute;
+  left: var(--gutter-x);
+  right: var(--gutter-x);
+  bottom: clamp(48px, 10vh, 96px);
+  color: var(--color-sand-50);
+  display: grid;
+  gap: 12px;
+  pointer-events: none;
+}
+.lbCap :global(.t-label),
+.lbCap :global(.t-lead) {
+  color: rgb(238 236 227 / 0.86);
+}
+.lbClose {
+  position: absolute;
+  top: clamp(16px, 3vw, 32px);
+  right: clamp(16px, 3vw, 32px);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgb(238 236 227 / 0.5);
+  color: var(--color-sand-50);
+  display: grid;
+  place-items: center;
+}
+.lbClose svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+/* galeria dentro da janela aberta */
+.lbPhoto {
+  position: absolute;
+  inset: 0;
+  animation: lbIn 0.7s var(--ease-out-expo) both;
+}
+@keyframes lbIn {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+}
+.lbCount {
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+.lbAlt {
+  max-width: 28ch;
+  animation: lbIn 0.7s var(--ease-out-expo) both;
+}
+.lbNav {
+  position: absolute;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin-top: -28px;
+  border-radius: 50%;
+  border: 1px solid rgb(238 236 227 / 0.5);
+  background: rgb(36 20 13 / 0.18);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: var(--color-sand-50);
+  display: grid;
+  place-items: center;
+  transition: background 0.3s, transform 0.3s var(--ease-out-expo);
+}
+.lbNav:hover {
+  background: rgb(238 236 227 / 0.16);
+  transform: scale(1.06);
+}
+.lbNav svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.lbPrev {
+  left: clamp(12px, 3vw, 40px);
+}
+.lbNext {
+  right: clamp(12px, 3vw, 40px);
+}
+@media (max-width: 52rem) {
+  .lbNav {
+    top: auto;
+    bottom: clamp(20px, 4vh, 40px);
+    margin-top: 0;
+    width: 48px;
+    height: 48px;
+  }
+  .lbCap {
+    bottom: calc(clamp(20px, 4vh, 40px) + 72px);
+  }
+}
+
+/* telas baixas (celular deitado): legenda só com o nome, sem invadir o arco vizinho */
+@media (max-height: 560px) {
+  .track {
+    --w: min(24vw, calc((100cqh - 64px) / 1.37));
+  }
+  .cap {
+    margin-inline: 0;
+  }
+  .cap :global(.t-small),
+  .n {
+    display: none;
+  }
+  .cap h3 {
+    font-size: 1rem;
+  }
+  .head :global(.t-lead) {
+    display: none;
+  }
+}

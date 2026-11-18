@@ -1,0 +1,6 @@
+Coloque aqui as fotos e videos originais, com os nomes no padrao:
+  NN_Pais_Lugar1-Lugar2_fotoN.jpeg   (ex.: 02_Japao_Kyoto-Naoshima_foto3.jpeg)
+  NN_Pais_Lugar1-Lugar2_video.mp4    (ex.: 08_Tanzania_Serengeti-Zanzibar_video.mp4)
+  br_<slug>_fotoN.jpeg               (Brasil, ex.: br_noronha_foto1.jpeg)
+  inst_*.jpeg                        (fotos institucionais da FASO)
+Esta pasta fica fora do git. O script scripts/process-media.mjs gera as versoes otimizadas.

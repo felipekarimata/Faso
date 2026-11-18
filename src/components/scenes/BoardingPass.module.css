@@ -1,0 +1,84 @@
+.scene {
+  position: relative;
+  min-height: 100vh;
+  padding: var(--pad-section) var(--gutter-x);
+  color: var(--color-sand-50);
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(48px, 9vh, 96px);
+  text-align: center;
+}
+/* a assinatura em Lora itálico, leve e grande: o fecho do site */
+.h {
+  max-width: 18ch;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 5.6vw, 5.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+  text-shadow: 0 2px 40px rgb(36 20 13 / 0.35);
+}
+.stage {
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 58px;
+  padding: 0 30px 0 34px;
+  border-radius: 999px;
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+  font-weight: 400;
+  font-size: 1rem;
+  text-decoration: none;
+  box-shadow: 0 0 0 0 rgb(238 236 227 / 0.35);
+  transition: gap var(--dur-3) var(--ease-out-expo), box-shadow 0.8s var(--ease-out-expo), background var(--dur-2);
+}
+.cta svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.cta:hover {
+  gap: 22px;
+  background: #fff;
+  box-shadow: 0 0 0 10px rgb(238 236 227 / 0.12);
+}
+.note {
+  color: rgb(238 236 227 / 0.72);
+}
+@media (max-width: 40rem) {
+  .ticket {
+    grid-template-columns: 1fr;
+  }
+  .main {
+    border-radius: 16px 16px 0 0;
+    -webkit-mask: none;
+    mask: none;
+  }
+  .stub {
+    border-radius: 0 0 16px 16px;
+    border-left: 0;
+    border-top: 2px dashed rgb(50 31 22 / 0.25);
+    -webkit-mask: none;
+    mask: none;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  .fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .barcode {
+    height: 44px;
+  }
+}

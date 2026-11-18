@@ -1,0 +1,233 @@
+.casa {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  color: var(--color-olive-700);
+  z-index: 2;
+  --beam: #fffdf5;
+  --light: #ffffff;
+  --light-op: 0;
+  --lamp: 0.08;
+}
+.casa[data-phase="manha"] {
+  --beam: #fffef8;
+  --light: #e9eef3;
+  --light-op: 0.14;
+  --lamp: 0.06;
+}
+.casa[data-phase="tarde"] {
+  --beam: #ffe2a8;
+  --light: #f0c78a;
+  --light-op: 0.17;
+  --lamp: 0.25;
+}
+.casa[data-phase="noite"] {
+  --beam: #d5def0;
+  --light: #6a5450;
+  --light-op: 0.3;
+  --lamp: 1;
+}
+/* à noite, os cantos escurecem como numa sala iluminada só pelo abajur */
+.vig {
+  display: none;
+}
+.casa[data-phase="noite"] .vig {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 72% 48%, transparent 30%, rgb(36 20 13 / 0.34) 100%);
+}
+.room {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ln {
+  fill: none;
+  stroke: var(--color-olive-700);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.fine {
+  stroke-width: 1;
+}
+.panel {
+  stroke-width: 1;
+  stroke-opacity: 0.2;
+}
+.boards {
+  fill: none;
+  stroke: var(--color-olive-700);
+  stroke-opacity: 0.09;
+  vector-effect: non-scaling-stroke;
+}
+.knob {
+  fill: var(--color-olive-700);
+}
+.light {
+  fill: var(--light);
+  opacity: calc(var(--light-op) * 0.8);
+}
+.lampGlow {
+  opacity: var(--lamp);
+}
+
+/* textos */
+.copy {
+  position: absolute;
+  z-index: 2;
+  left: var(--gutter-x);
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: min(36rem, 38vw);
+}
+.lead h1 {
+  font-size: clamp(2.5rem, 4.6vw, 4.75rem);
+  line-height: 1;
+  color: var(--color-olive-700);
+}
+.lead p {
+  margin-top: 24px;
+  color: var(--color-ink-muted);
+  max-width: 28ch;
+}
+.today {
+  visibility: hidden;
+  max-width: min(46rem, 50vw);
+}
+.today h2 {
+  margin: 10px 0 14px;
+  font-size: clamp(2.4rem, 4.4vw, 4.75rem);
+  color: var(--color-olive-700);
+}
+.today :global(.t-small),
+.today > p:first-child {
+  color: var(--color-ink-muted);
+}
+.time {
+  color: var(--color-ink-muted);
+}
+.welcome {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-olive-700);
+  margin-bottom: 14px;
+}
+/* o país ao lado do nome, discreto, para ninguém ficar perguntando onde é */
+.country {
+  display: inline-block;
+  margin-left: 0.7em;
+  padding: 6px 12px 5px;
+  border: 1px solid rgb(74 90 52 / 0.35);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  vertical-align: 0.9em;
+  color: var(--color-olive-700);
+  white-space: nowrap;
+}
+.season {
+  margin-top: 6px;
+  color: var(--color-ink-muted);
+  max-width: 34ch;
+}
+.open {
+  margin-top: 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 54px;
+  padding: 0 26px 0 30px;
+  border-radius: 999px;
+  background: var(--color-olive-700);
+  color: var(--color-sand-50);
+  font-weight: 400;
+  transition: background var(--dur-2), gap var(--dur-3) var(--ease-out-expo);
+}
+.open svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.open:hover {
+  background: var(--color-olive-900);
+  gap: 20px;
+}
+.hint {
+  position: absolute;
+  left: var(--gutter-x);
+  bottom: clamp(28px, 5vh, 48px);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.6875rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-olive-700);
+}
+.hint i {
+  order: -1;
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(var(--color-olive-700), transparent);
+  animation: drip 2.2s var(--ease-in-out) infinite;
+  transform-origin: top;
+}
+@keyframes drip {
+  0% { transform: scaleY(0); }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+.windowHit {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  width: min(23vw, 40vh);
+  height: min(48vw, 62vh);
+  transform: translate(-50%, -42%);
+  border-radius: 999px 999px 0 0;
+}
+
+@media (max-width: 52rem), (orientation: portrait) {
+  .copy {
+    top: clamp(88px, 14svh, 132px);
+    transform: none;
+    left: 24px;
+    right: 24px;
+    max-width: none;
+    text-align: center;
+  }
+  .lead h1 {
+    font-size: clamp(2.1rem, 8.6vw, 3rem);
+  }
+  .lead p {
+    margin-inline: auto;
+    margin-top: 14px;
+  }
+  .today h2 {
+    font-size: clamp(2.2rem, 10vw, 3.4rem);
+  }
+  .open {
+    margin-top: 18px;
+    height: 50px;
+  }
+  .season {
+    display: none;
+  }
+  .windowHit {
+    width: 46vw;
+    height: 40svh;
+    transform: translate(-50%, -10%);
+  }
+}
