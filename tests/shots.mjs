@@ -16,13 +16,10 @@ async function run(name, viewport, mobile) {
   await page.goto(URL, { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   await page.screenshot({ path: `${OUT}/${name}-00-preloader.png` });
-  const btn = page.getByRole("button", { name: /silêncio|silence/i });
-  await btn.waitFor({ state: "visible", timeout: 15000 });
-  await page.waitForFunction(() => [...document.querySelectorAll("button")].some((b) => /silêncio|silence/i.test(b.textContent) && !b.disabled), null, { timeout: 15000 });
-  await page.waitForTimeout(700);
-  await page.screenshot({ path: `${OUT}/${name}-01-preloader-ready.png` });
-  await btn.click();
-  await page.waitForTimeout(3600);
+  await page.waitForTimeout(2400);
+  await page.screenshot({ path: `${OUT}/${name}-01-preloader-carimbo.png` });
+  await page.waitForFunction(() => !document.querySelector("[role=dialog][aria-label=FASO]"), null, { timeout: 20000 });
+  await page.waitForTimeout(2500);
   await page.screenshot({ path: `${OUT}/${name}-02-casa.png` });
   const H = await page.evaluate(() => window.innerHeight);
   // posições de cada cena (pin-spacer quando houver)

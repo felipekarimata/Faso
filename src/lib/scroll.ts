@@ -21,7 +21,7 @@ export const lockScroll = () => (lenis ? lenis.stop() : (document.documentElemen
 export const unlockScroll = () => (lenis ? lenis.start() : (document.documentElement.style.overflow = ""));
 
 /** Posições de cada cena para o "Avançar" e a trilha lateral. */
-export const SCENES = ["casa", "chegada", "experiencias", "tudo", "como", "mundo", "quem", "convite"] as const;
+export const SCENES = ["casa", "chegada", "experiencias", "tudo", "como", "mundo", "diferenciais", "quem", "convite"] as const;
 export type SceneId = (typeof SCENES)[number];
 const marks = new Map<string, () => number>();
 export const setMark = (id: string, fn: () => number) => marks.set(id, fn);

@@ -261,3 +261,72 @@
     display: none;
   }
 }
+
+/* janela de avião: moldura clara da cabine e o vidro recuado */
+.arch {
+  box-shadow:
+    0 0 0 clamp(6px, 0.7vw, 11px) var(--color-sand-100),
+    0 0 0 calc(clamp(6px, 0.7vw, 11px) + 1px) rgb(50 31 22 / 0.18),
+    0 30px 60px -24px rgb(20 12 8 / 0.6);
+}
+.arch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  box-shadow: var(--pane);
+  pointer-events: none;
+}
+
+/* galeria limpa: janelas lado a lado, moldura fina */
+.track {
+  --gap: clamp(48px, 6vw, 110px);
+  --w: min(27vw, calc((100cqh - 130px) / 1.4));
+  align-items: flex-start;
+  gap: var(--gap);
+}
+.cap {
+  margin-top: 8px;
+}
+.arch {
+  box-shadow:
+    0 0 0 1px rgb(67 84 44 / 0.18),
+    0 30px 50px -30px rgb(20 12 8 / 0.45);
+}
+.arch::after {
+  display: none;
+}
+.ghost {
+  display: none;
+}
+@media (max-width: 52rem) {
+  .track {
+    --w: min(60vw, calc((100cqh - 140px) / 1.45));
+  }
+}
+
+/* fechar o álbum: pílula clara no alto, ao centro, bem visível */
+.lbClose {
+  z-index: 5;
+  top: clamp(18px, 3vh, 32px);
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  width: max-content;
+  height: 48px;
+  padding: 0 22px 0 18px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  box-shadow: 0 14px 30px -14px rgb(0 0 0 / 0.6);
+}
+.lbClose svg {
+  stroke-width: 1.8;
+}

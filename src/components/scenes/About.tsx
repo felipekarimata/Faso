@@ -63,6 +63,12 @@ export default function About() {
   const [letter, setLetter] = useState(false);
   const closeLetter = useCallback(() => setLetter(false), []);
   const [now, setNow] = useState("");
+  // o menu do topo pode abrir a carta dos fundadores
+  useEffect(() => {
+    const o = () => setLetter(true);
+    window.addEventListener("faso:letter", o);
+    return () => window.removeEventListener("faso:letter", o);
+  }, []);
 
   // relógio do painel, na hora de São Paulo
   useEffect(() => {

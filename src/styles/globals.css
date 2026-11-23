@@ -19,7 +19,7 @@
   --color-surface: var(--color-sand-50);
   --color-surface-inverse: var(--color-olive-900);
   --color-ink: var(--color-earth-800);
-  --color-ink-muted: rgb(50 31 22 / 0.72);
+  --color-ink-muted: rgb(50 31 22 / 0.82);
   --color-line: rgb(67 84 44 / 0.22);
   --color-on-photo: var(--color-sand-50);
 
@@ -51,12 +51,14 @@
   --fs-display: clamp(2.75rem, 6vw, 6rem);
   --fs-h1: clamp(2rem, 4vw, 3.5rem);
   --fs-h2: clamp(1.5rem, 2.5vw, 2.25rem);
-  --fs-lead: clamp(1.125rem, 1.5vw, 1.375rem);
+  --fs-lead: clamp(1.05rem, 1.3vw, 1.25rem);
   --fs-body: 1rem;
   --fs-small: 0.875rem;
   --fs-label: 0.6875rem;
 
-  --arch: 999px 999px 0 0;
+  --arch: 46% / 34%;
+  /* sombra interna das janelas de avião: o vidro fica um pouco recuado na moldura */
+  --pane: inset 0 0 0 1px rgb(255 255 255 / 0.16), inset 0 14px 32px -8px rgb(20 12 8 / 0.55), inset 0 -10px 24px -12px rgb(20 12 8 / 0.4);
   --shadow-paper: 0 1px 1px rgb(50 31 22 / 0.06), 0 12px 24px -6px rgb(50 31 22 / 0.18),
     0 40px 80px -20px rgb(36 20 13 / 0.35);
 
@@ -165,12 +167,14 @@
   font-size: var(--fs-h2);
   line-height: 1.2;
 }
+/* subtítulo: sem serifa e leve, para não disputar com o título em Lora */
 @utility t-lead {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
+  font-style: normal;
   font-weight: 400;
   font-size: var(--fs-lead);
-  line-height: 1.5;
+  line-height: 1.65;
+  letter-spacing: 0.005em;
 }
 @utility t-body {
   font-family: var(--font-sans);
@@ -185,7 +189,7 @@
 }
 @utility t-label {
   font-family: var(--font-sans);
-  font-weight: 400;
+  font-weight: 500;
   font-size: var(--fs-label);
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -312,4 +316,17 @@
 /* cada frase começa numa linha nova (ver components/ui/lines.tsx) */
 .sentence {
   display: block;
+}
+
+/* ---------- leitura: destaque nos títulos e contraste sobre foto e vídeo ---------- */
+.hl {
+  font-style: italic;
+  font-weight: 500;
+  color: #6b8247;
+}
+[data-ink="dark"] .hl {
+  color: var(--color-sage-300);
+}
+section[data-ink="dark"] :is(h1, h2, h3, .t-lead) {
+  text-shadow: 0 1px 2px rgb(20 14 10 / 0.3), 0 2px 22px rgb(20 14 10 / 0.5);
 }

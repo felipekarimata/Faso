@@ -46,7 +46,7 @@ export function routeArc(a: LatLon, b: LatLon, aspect: number) {
 }
 
 /** Caminho com escalas: um arco por trecho, e a caixa que enquadra tudo. */
-export function routePath(points: LatLon[], aspect: number) {
+export function routePath(points: LatLon[], aspect: number, tight = false) {
   const P = points.map(project);
   let d = `M${P[0]![0].toFixed(1)} ${P[0]![1].toFixed(1)}`;
   const ys: number[] = [];
@@ -61,9 +61,11 @@ export function routePath(points: LatLon[], aspect: number) {
   const xs = P.map((p) => p[0]);
   const yy = P.map((p) => p[1]).concat(ys);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...yy), y1 = Math.max(...yy);
-  let w = Math.max(x1 - x0 + 380, 420);
-  const h = Math.max(y1 - y0 + 150, w / aspect);
+  // tight (celular): a rota ocupa o quadro de canto a canto, com folga só para os rótulos
+  let w = tight ? Math.max((x1 - x0) * 1.45 + 100, 170) : Math.max(x1 - x0 + 380, 420);
+  const h = Math.max(y1 - y0 + (tight ? 60 : 150), w / aspect);
   w = Math.max(w, h * aspect);
-  const cx = (x0 + x1) / 2, cyy = (y0 + y1) / 2;
+  // no modo tight, o quadro anda um pouco para a direita: o nome do destino fica à direita do ponto
+  const cx = (x0 + x1) / 2 + (tight ? w * 0.09 : 0), cyy = (y0 + y1) / 2;
   return { d, P, viewBox: [cx - w / 2, cyy - h / 2, w, h] as const, scale: w / 1000 };
 }

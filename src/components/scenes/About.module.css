@@ -240,7 +240,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #6b2f22, #4a1d14 60%, #36140d);
+  background: radial-gradient(circle at 35% 30%, #6d8452, #43542c 60%, #2c3a1b);
   box-shadow: inset 0 2px 5px rgb(255 255 255 / 0.18), inset 0 -3px 8px rgb(0 0 0 / 0.35), 0 4px 10px -3px rgb(36 20 13 / 0.6);
   transform: rotate(-8deg);
   transition: transform 0.7s var(--ease-out-expo);
@@ -265,9 +265,10 @@
   line-height: 1.15;
 }
 .letterTxt small {
-  font-family: var(--font-script);
-  font-size: 1.35rem;
-  line-height: 1;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.2;
   color: #1f2b4a;
 }
 .arrow {
@@ -310,4 +311,40 @@
     width: 48px;
     height: 48px;
   }
+}
+
+/* mais contraste no painel: letras mais escuras e encorpadas, plaquinhas com relevo */
+.cell {
+  box-shadow:
+    0 1px 0 #fff inset,
+    0 -1px 0 rgb(67 84 44 / 0.08) inset,
+    0 0 0 1px rgb(67 84 44 / 0.14),
+    0 3px 6px -1px rgb(50 31 22 / 0.28);
+}
+.cell b {
+  color: #2c3a1c;
+  -webkit-text-stroke: 0.035em currentColor;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.7), 0 2px 4px rgb(50 31 22 / 0.22);
+}
+.tickTrack span {
+  font-weight: 500;
+  color: #2c3a1c;
+}
+.code {
+  color: rgb(50 31 22 / 0.66);
+}
+.status {
+  font-weight: 500;
+}
+.board {
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 0.8) inset,
+    0 0 0 1px rgb(67 84 44 / 0.2),
+    0 2px 0 6px rgb(238 236 227 / 0.08),
+    0 60px 100px -40px rgb(10 6 4 / 0.75);
+}
+
+.lead {
+  justify-self: center;
+  text-align: center;
 }

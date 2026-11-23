@@ -19,6 +19,7 @@ import Room from "./scenes/Room";
 import FlightRoute from "./scenes/FlightRoute";
 import Experiences from "./scenes/Experiences";
 import About from "./scenes/About";
+import Differentials from "./scenes/Differentials";
 import Care360 from "./scenes/Care360";
 import Process from "./scenes/Process";
 import World from "./scenes/World";
@@ -127,8 +128,36 @@ export default function Experience({ locale, initialSlug, pinned }: Props) {
     };
   }, [slug]);
 
-  const enter = useCallback((withSound: boolean) => {
-    sound.set(withSound);
+  const enter = useCallback((withSound?: boolean) => {
+    // abertura com os botões: "Entrar com som" liga a música já no clique
+    if (withSound !== undefined) {
+      sound.set(withSound);
+      document.body.classList.remove("is-loading");
+      setEntered(true);
+      setTimeout(() => {
+        import("@/lib/scroll").then((m) => m.unlockScroll());
+        ScrollTrigger.refresh();
+      }, 50);
+      return;
+    }
+    /* sem botões na entrada: a música começa no primeiro toque ou clique, se a pessoa não a desligou antes
+       (o navegador só deixa tocar som depois de um gesto) */
+    let pref: string | null = null;
+    try {
+      pref = localStorage.getItem("faso-sound");
+    } catch {}
+    if (pref !== "0") {
+      const start = (e: Event) => {
+        ["pointerdown", "keydown", "touchend"].forEach((e) => window.removeEventListener(e, start));
+        // tocou no próprio botão de som: a escolha é dela
+        if ((e.target as Element | null)?.closest?.("button[aria-pressed]")) return;
+        try {
+          if (localStorage.getItem("faso-sound") === "0") return;
+        } catch {}
+        if (!sound.on) sound.set(true);
+      };
+      ["pointerdown", "keydown", "touchend"].forEach((e) => window.addEventListener(e, start, { passive: true }));
+    }
     document.body.classList.remove("is-loading");
     setEntered(true);
     setTimeout(() => {
@@ -194,6 +223,7 @@ export default function Experience({ locale, initialSlug, pinned }: Props) {
         <Care360 />
         <Process />
         <World />
+        <Differentials />
         <About />
         <BoardingPass />
         <Footer />

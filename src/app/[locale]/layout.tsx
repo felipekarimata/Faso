@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { lora, poppins, script } from "../fonts";
+import { lora, poppins, script, script2, hand } from "../fonts";
 import { LOCALES, MESSAGES, isLocale } from "@/content/messages";
 import { BRAND } from "@/content/brand";
 import "@/styles/globals.css";
@@ -35,7 +35,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <html lang={locale === "pt" ? "pt-BR" : "en"} className={`${lora.variable} ${poppins.variable} ${script.variable}`}>
+    <html lang={locale === "pt" ? "pt-BR" : "en"} className={`${lora.variable} ${poppins.variable} ${script.variable} ${script2.variable} ${hand.variable}`}>
       <body>{children}</body>
     </html>
   );

@@ -3,7 +3,7 @@
   height: 100vh;
   height: 100svh;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
   gap: 8px;
   padding: clamp(100px, 13vh, 132px) var(--gutter-x) clamp(40px, 7vh, 72px);
   color: var(--color-sand-50);
@@ -155,5 +155,404 @@
   .fact dt {
     font-size: 0.6rem;
     letter-spacing: 0.16em;
+  }
+}
+
+/* ---------- avisos de bordo da FASO ---------- */
+/* a coluna dos avisos: a frase em cima, presa às caixinhas */
+.notesBox {
+  grid-row: 2;
+  grid-column: 1;
+  position: relative;
+  z-index: 2;
+  justify-self: end;
+  align-self: start;
+  margin-top: 2vh;
+  width: min(100%, 360px);
+  display: grid;
+  gap: 12px;
+}
+.notesH {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 12px;
+  align-items: start;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--color-olive-700);
+  color: var(--color-sand-50);
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 1.4vw, 1.3rem);
+  line-height: 1.3;
+  box-shadow: 0 18px 36px -18px rgb(0 0 0 / 0.6);
+}
+.notesH :global(.sentence) {
+  grid-column: 2;
+}
+.notesH :global(.hl) {
+  color: var(--color-sage-300);
+}
+.notesDot {
+  grid-row: 1 / span 2;
+  width: 10px;
+  height: 10px;
+  margin-top: 0.45em;
+  border-radius: 50%;
+  background: var(--color-sage-300);
+  box-shadow: 0 0 0 0 rgb(185 192 152 / 0.7);
+  animation: live 2s ease-out infinite;
+}
+@keyframes live {
+  to { box-shadow: 0 0 0 10px rgb(185 192 152 / 0); }
+}
+.notes {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+/* todas no mesmo lugar: uma por vez */
+.notes > .note {
+  grid-area: 1 / 1;
+  align-self: start;
+}
+.mapWrap {
+  grid-row: 2;
+  grid-column: 1;
+}
+/* caixinha de mensagem: papel claro, sem cara de aplicativo */
+.note {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 14px;
+  padding: 14px 18px 15px;
+  border-radius: 14px 14px 14px 4px;
+  background: rgb(251 248 240 / 0.94);
+  color: var(--color-earth-800);
+  box-shadow: 0 18px 36px -18px rgb(0 0 0 / 0.55);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  visibility: hidden;
+  overflow: hidden;
+}
+.note b {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--color-olive-700);
+}
+.warn {
+  border-left: 3px solid #c9822e;
+}
+.warn b {
+  color: #9a5a17;
+}
+.turbBox {
+  fill: #fbf8f0;
+  stroke: #c9822e;
+  stroke-width: 1;
+}
+.turbSign {
+  fill: none;
+  stroke: #c9822e;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.turbMark {
+  fill: none;
+  stroke: #9a5a17;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+/* o mapa abre espaço para os avisos ao lado */
+@media (min-width: 52.01rem) {
+  .map {
+    right: 390px;
+    width: auto;
+  }
+}
+@media (max-width: 52rem) {
+  .notesBox {
+    align-self: end;
+    width: 100%;
+    gap: 8px;
+  }
+  .notesH {
+    padding: 10px 14px;
+    font-size: 1rem;
+  }
+  .notes {
+    height: 128px;
+  }
+  .note {
+    position: absolute;
+    inset: 0 0 auto;
+  }
+  .map {
+    bottom: 210px;
+    height: auto;
+  }
+}
+
+/* leitura sobre o vídeo */
+.head :is(h2, p),
+.facts :is(dt, dd) {
+  text-shadow: 0 1px 2px rgb(20 14 10 / 0.35), 0 2px 22px rgb(20 14 10 / 0.6);
+}
+
+.noteTxt {
+  display: grid;
+  gap: 3px;
+}
+/* o ícone em círculo, com um pulso quando a mensagem chega */
+.icon {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-olive-700);
+  color: var(--color-sand-50);
+}
+.icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--color-olive-700);
+  animation: ping 1.6s var(--ease-out-expo) infinite;
+}
+@keyframes ping {
+  from { transform: scale(1); opacity: 0.7; }
+  to { transform: scale(1.7); opacity: 0; }
+}
+.icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.warn .icon {
+  background: #c9822e;
+}
+.warn .icon::after {
+  border-color: #c9822e;
+}
+.note:not(.warn) {
+  border-left: 3px solid var(--color-olive-700);
+}
+
+
+/* mensagens: uma por vez, conforme o avião anda */
+.note {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s var(--ease-out-expo), transform 0.7s var(--ease-out-expo), visibility 0s 0.45s;
+}
+.note.show {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.5s var(--ease-out-expo), transform 0.7s var(--ease-out-expo);
+}
+
+/* ---------- o arraste ---------- */
+.drag {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  width: min(100%, 720px);
+  padding-block: 6px 10px;
+  visibility: hidden;
+}
+.track {
+  position: relative;
+  height: 52px;
+  margin-inline: 26px;
+  cursor: grab;
+  touch-action: none;
+}
+.track:active {
+  cursor: grabbing;
+}
+.rail,
+.fill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  border-radius: 2px;
+}
+.rail {
+  right: 0;
+  background: repeating-linear-gradient(90deg, rgb(238 236 227 / 0.5) 0 6px, transparent 6px 12px);
+}
+.fill {
+  width: 0;
+  background: var(--color-sand-50);
+}
+.knob {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 52px;
+  height: 52px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-sand-50);
+  box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.6), 0 0 0 6px rgb(238 236 227 / 0.18);
+  animation: nudge 2.4s ease-in-out infinite;
+}
+.started .knob {
+  animation: none;
+}
+@keyframes nudge {
+  0%, 100% { box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.6), 0 0 0 6px rgb(238 236 227 / 0.18); }
+  50% { box-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.6), 0 0 0 14px rgb(238 236 227 / 0); }
+}
+.knob:focus-visible {
+  outline: 2px solid var(--color-sand-50);
+  outline-offset: 4px;
+}
+.knobMono {
+  width: 26px;
+  height: auto;
+  fill: var(--color-olive-700);
+}
+.dragHint {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-sand-50);
+  text-shadow: 0 1px 12px rgb(20 14 10 / 0.6);
+  white-space: nowrap;
+}
+.started .dragHint {
+  opacity: 0.6;
+}
+@media (max-width: 52rem) {
+  .drag {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .dragHint {
+    text-align: center;
+  }
+}
+
+/* sóbrio: sem pulso nos ícones */
+.icon::after {
+  display: none;
+}
+.icon {
+  width: 38px;
+  height: 38px;
+  background: transparent;
+  color: var(--color-olive-700);
+  border: 1px solid rgb(67 84 44 / 0.35);
+}
+.warn .icon {
+  background: transparent;
+  color: #9a5a17;
+  border-color: rgb(154 90 23 / 0.45);
+}
+.icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* o botão da FASO chama atenção: cresce e volta, com um anel de luz, até ser tocado */
+.knob {
+  animation: knobBeat 1.8s ease-in-out infinite;
+}
+.knob::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--color-sand-50);
+  animation: knobRing 1.8s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes knobBeat {
+  0%, 100% { scale: 1; }
+  45% { scale: 1.14; }
+}
+@keyframes knobRing {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.started .knob,
+.started .knob::after {
+  animation: none;
+}
+.started .knob::after {
+  opacity: 0;
+}
+.dragHint {
+  min-width: 13ch;
+  font-size: 0.8rem;
+}
+
+/* celular: os avisos ganham linha própria embaixo do mapa, nunca por cima do nome do destino */
+@media (max-width: 52rem) {
+  .scene {
+    height: auto;
+    min-height: 100svh;
+    grid-template-rows: auto minmax(150px, 1fr) auto auto auto;
+  }
+  .notesBox {
+    grid-row: 3;
+    align-self: start;
+    margin-top: 0;
+  }
+  .map {
+    bottom: 2vh;
+  }
+}
+
+/* celular: o mapa grande, com o avião cruzando de canto a canto; o arraste logo embaixo e os avisos depois */
+@media (max-width: 52rem) {
+  .scene {
+    grid-template-rows: auto auto auto auto auto;
+    gap: 14px;
+  }
+  .head {
+    grid-row: 1;
+  }
+  .mapWrap {
+    grid-row: 2;
+    height: min(92vw, 48svh);
+    padding: 0;
+  }
+  .map {
+    inset: 0;
+    bottom: 0;
+    height: 100%;
+    -webkit-mask-image: radial-gradient(farthest-side, #000 80%, transparent);
+    mask-image: radial-gradient(farthest-side, #000 80%, transparent);
+  }
+  .drag {
+    grid-row: 3;
+  }
+  .notesBox {
+    grid-row: 4;
+  }
+  .facts {
+    grid-row: 5;
   }
 }

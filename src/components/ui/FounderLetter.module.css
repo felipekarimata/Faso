@@ -74,7 +74,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #6b2f22, #4a1d14 60%, #36140d);
+  background: radial-gradient(circle at 35% 30%, #6d8452, #43542c 60%, #2c3a1b);
   box-shadow: inset 0 2px 6px rgb(255 255 255 / 0.18), inset 0 -4px 10px rgb(0 0 0 / 0.35), 0 6px 14px -4px rgb(36 20 13 / 0.55);
 }
 .sealMono {
@@ -88,9 +88,11 @@
   margin-bottom: clamp(24px, 4vh, 40px);
 }
 .greet {
-  font-family: var(--font-script);
-  font-size: clamp(2rem, 4.6vw, 2.6rem);
-  line-height: 1.1;
+  /* letra legível no lugar da caligrafia */
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  line-height: 1.2;
   color: #2f3d22;
   margin-bottom: 18px;
 }
@@ -126,14 +128,15 @@
   display: grid;
   gap: 2px;
 }
+/* assinatura à mão, a caneta azul: cada fundador com a sua letra */
 .sign {
   display: block;
   font-family: var(--font-script);
-  font-size: clamp(2.8rem, 7vw, 3.8rem);
-  line-height: 1.25;
+  font-size: clamp(2.6rem, 6vw, 3.4rem);
+  line-height: 1.15;
   color: #1f2b4a;
-  margin-left: -4px;
-  transform: rotate(-4deg);
+  margin-left: -2px;
+  transform: rotate(-5deg);
   transform-origin: left center;
   white-space: nowrap;
 }
@@ -175,4 +178,61 @@
 .line,
 .after {
   visibility: hidden;
+}
+
+.signer:nth-child(2) .sign {
+  font-family: var(--font-script2);
+  font-size: clamp(2.4rem, 5.4vw, 3.1rem);
+  transform: rotate(-3deg);
+}
+
+/* escrita à mão, a caneta: o texto da carta em letra manuscrita */
+.greet,
+.p,
+.drop,
+.closing {
+  font-family: var(--font-hand);
+  font-style: normal;
+  font-weight: 500;
+  color: #22304f;
+  letter-spacing: 0.005em;
+}
+.greet {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+}
+.p {
+  font-size: clamp(1.45rem, 2.4vw, 1.7rem);
+  line-height: 1.45;
+}
+.drop {
+  font-size: clamp(1.9rem, 3.8vw, 2.4rem);
+  line-height: 1.25;
+  color: #22304f;
+}
+.closing {
+  font-size: clamp(1.5rem, 2.6vw, 1.75rem);
+}
+/* assinaturas de verdade: rabiscadas, maiores, com o risco por baixo */
+.sign {
+  position: relative;
+  font-size: clamp(3.4rem, 8vw, 4.6rem);
+  line-height: 1;
+  padding-bottom: 10px;
+  transform: rotate(-6deg);
+}
+.signer:nth-child(2) .sign {
+  font-size: clamp(3.2rem, 7.6vw, 4.3rem);
+  transform: rotate(-4deg);
+}
+.sign::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  bottom: 2px;
+  width: 92%;
+  height: 14px;
+  background: no-repeat center / 100% 100% url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'><path d='M2 9C40 4 90 12 130 6S185 3 198 8' fill='none' stroke='%231f2b4a' stroke-width='2' stroke-linecap='round'/></svg>");
+}
+.signer:nth-child(2) .sign::after {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'><path d='M4 5C50 12 110 2 150 9C170 12 186 6 196 3' fill='none' stroke='%231f2b4a' stroke-width='2' stroke-linecap='round'/></svg>");
 }

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap, ScrollTrigger, useGSAP, isReduced, isNarrow } from "@/lib/gsap";
 import { bg, LOOKS } from "@/lib/bg";
-import { lockScroll, unlockScroll } from "@/lib/scroll";
+import { getLenis, lockScroll, unlockScroll } from "@/lib/scroll";
 import { sound } from "@/lib/audio";
 import { shuffle } from "@/lib/random";
 import type { Photo } from "@/lib/media";
@@ -62,17 +62,54 @@ export default function Experiences() {
           onToggle: (st) => bg.setCovered(st.isActive), // fundo creme cobre o vídeo: pausa o WebGL
         },
       });
-      gsap.fromTo(q(`.${s.ghost}`), { xPercent: 6 }, { xPercent: -36, ease: "none", scrollTrigger: { trigger: root.current, start: "top top", end: () => `+=${dx() * 1.25}`, scrub: 0.6, invalidateOnRefresh: true } });
+      // no celular, arrastar para o lado também avança (e volta) o trilho, como rolar para baixo
+      const sec = root.current!;
+      let g: { x: number; y: number; dir: "h" | "v" | null } | null = null;
+      const onStart = (e: TouchEvent) => {
+        const t = e.touches[0]!;
+        g = { x: t.clientX, y: t.clientY, dir: null };
+      };
+      const onMove = (e: TouchEvent) => {
+        if (!g || !xt.scrollTrigger?.isActive) return;
+        const t = e.touches[0]!;
+        const ddx = t.clientX - g.x;
+        const ddy = t.clientY - g.y;
+        if (!g.dir) {
+          if (Math.abs(ddx) < 8 && Math.abs(ddy) < 8) return;
+          g.dir = Math.abs(ddx) > Math.abs(ddy) ? "h" : "v";
+        }
+        if (g.dir !== "h") return;
+        e.preventDefault();
+        const by = -ddx * (isNarrow() ? 1.1 : 1.25);
+        const l = getLenis();
+        if (l) l.scrollTo(l.scroll + by, { immediate: true, force: true });
+        else window.scrollBy(0, by);
+        g.x = t.clientX;
+        g.y = t.clientY;
+      };
+      const onEnd = () => (g = null);
+      sec.addEventListener("touchstart", onStart, { passive: true });
+      sec.addEventListener("touchmove", onMove, { passive: false });
+      sec.addEventListener("touchend", onEnd);
+      sec.addEventListener("touchcancel", onEnd);
       q(`.${s.item}`).forEach((it) => {
         // a janela que passa pelo centro cresce e acende; as outras recuam
+        // janelas de um avião só: a do centro acende, as outras ficam um pouco apagadas (sem mudar de tamanho)
+        const win = it.querySelector(`.${s.arch}`);
         gsap
           .timeline({ scrollTrigger: { trigger: it, containerAnimation: xt, start: "left right", end: "right left", scrub: true } })
-          .fromTo(it, { scale: 0.82, opacity: 0.45 }, { scale: 1, opacity: 1, ease: "power1.out" })
-          .to(it, { scale: 0.82, opacity: 0.45, ease: "power1.in" });
+          .fromTo(win, { opacity: 0.55 }, { opacity: 1, ease: "power1.out" })
+          .to(win, { opacity: 0.55, ease: "power1.in" });
         const media = it.querySelector(`.${s.parallax}`);
         if (media) gsap.fromTo(media, { xPercent: -8 }, { xPercent: 8, ease: "none", scrollTrigger: { trigger: it, containerAnimation: xt, start: "left right", end: "right left", scrub: true } });
       });
-      gsap.fromTo(q(`.${s.arch}`), { clipPath: "inset(100% 0 0 0 round 999px 999px 0 0)" }, { clipPath: "inset(0% 0 0 0 round 999px 999px 0 0)", duration: 1.6, stagger: 0.12, ease: "expo.inOut", scrollTrigger: { trigger: root.current, start: "top 70%" } });
+      gsap.fromTo(q(`.${s.arch}`), { clipPath: "inset(100% 0 0 0 round 46% / 34%)" }, { clipPath: "inset(0% 0 0 0 round 46% / 34%)", clearProps: "clipPath", duration: 1.6, stagger: 0.12, ease: "expo.inOut", scrollTrigger: { trigger: root.current, start: "top 70%" } });
+      return () => {
+        sec.removeEventListener("touchstart", onStart);
+        sec.removeEventListener("touchmove", onMove);
+        sec.removeEventListener("touchend", onEnd);
+        sec.removeEventListener("touchcancel", onEnd);
+      };
     },
     { scope: root },
   );
@@ -126,10 +163,10 @@ export default function Experiences() {
   const name = dest.name[locale];
   return (
     <section ref={root} id="experiencias" className={s.scene} data-ink="light" aria-labelledby="exp-h">
-      <div className={s.ghost} aria-hidden="true">{name}</div>
+
       <div className={s.head} data-fade>
         <p className="t-label">{name}</p>
-        <h2 id="exp-h" className="t-h1">{t.exp.h}</h2>
+        <h2 id="exp-h" className="t-h1">{lines(t.exp.h)}</h2>
         <p className="t-lead">{lines(t.exp.p)}</p>
       </div>
       <div className={s.rail} data-fade>
@@ -139,6 +176,7 @@ export default function Experiences() {
           const alt = photo ? photo.alt[locale] : `${sp.name[locale]}, ${name}`;
           return (
             <article key={i} className={`${s.item} ${photo?.orient === "h" ? s.wide : ""}`}>
+
               <button className={`${s.arch} sheen`} onClick={(e) => openLB(i, e.currentTarget)} data-cursor={t.cursor.view} aria-label={`${sp.name[locale]}: ${sp.line[locale]}`}>
                 <div className={s.parallax}>
                   <ArchMedia dest={dest} media={media} photo={photo} video={media.videoSpot === i} alt={alt} sizes="(max-width: 820px) 80vw, 40vw" />
@@ -209,6 +247,7 @@ export default function Experiences() {
           )}
           <button className={s.lbClose} onClick={closeLB} aria-label={t.a11y.close} data-cursor={t.a11y.close}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            <span>{t.a11y.close}</span>
           </button>
         </div>
       )}

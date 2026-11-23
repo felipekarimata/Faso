@@ -16,7 +16,7 @@ import { lines } from "../ui/lines";
 
 const R = 168;
 const C = 200;
-const STEP_MS = 3200;
+const STEP_MS = 6000;
 const pos = (md: string, r = R) => {
   const a = yearFraction(md) * Math.PI * 2 - Math.PI / 2;
   return [C + r * Math.cos(a), C + r * Math.sin(a)] as const;
@@ -85,6 +85,10 @@ export default function World() {
         .from(q(`.${s.dot}`), { scale: 0, transformOrigin: "center", stagger: 0.035, duration: 0.6, ease: "back.out(2.4)" }, 0.4)
         .from(q(`.${s.month}`), { autoAlpha: 0, stagger: 0.03, duration: 0.4 }, 0.6);
       gsap.from(q(`.${s.cards} > li`), { y: 50, autoAlpha: 0, stagger: 0.07, duration: 1, ease: "expo.out", scrollTrigger: { trigger: q(`.${s.cards}`)[0], start: "top 92%" } });
+      // o pouso: cada foto nasce em traço, quase um desenho, e ganha a cor real ao chegar
+      q(`.${s.cards} img`).forEach((img) => {
+        gsap.fromTo(img, { filter: "grayscale(1) contrast(2.2) brightness(1.35) sepia(0.25)", opacity: 0.55 }, { filter: "grayscale(0) contrast(1) brightness(1) sepia(0)", opacity: 1, ease: "none", scrollTrigger: { trigger: img, start: "top 95%", end: "top 45%", scrub: true } });
+      });
     },
     { scope: root },
   );
@@ -94,7 +98,7 @@ export default function World() {
     <section ref={root} id="mundo" className={s.scene} data-ink="dark" data-fade aria-labelledby="world-h">
       <div className={s.top}>
         <div className={s.copy}>
-          <h2 id="world-h" className={`${s.h} t-display`}>{t.world.h(keepWhole(dest.name[locale]))}</h2>
+          <h2 id="world-h" className={`${s.h} t-display`}>{lines(t.world.h(keepWhole(dest.name[locale])))}</h2>
           <p className={`${s.p} t-lead`}>{lines(t.world.p)}</p>
           <button className={s.play} onClick={() => setPlaying((p) => !p)} aria-pressed={playing} data-magnetic>
             <span className={s.icon} aria-hidden="true">{playing ? <><i /><i /></> : <b />}</span>

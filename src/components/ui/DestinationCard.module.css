@@ -66,3 +66,13 @@
 @keyframes fill {
   from { transform: scaleX(0); }
 }
+
+.arch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  box-shadow: var(--pane);
+  pointer-events: none;
+}

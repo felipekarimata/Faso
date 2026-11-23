@@ -1,0 +1,353 @@
+.scene {
+  position: relative;
+  background: var(--color-sand-100);
+  color: var(--color-olive-700);
+  padding: clamp(110px, 16vh, 170px) var(--gutter-x) clamp(90px, 14vh, 150px);
+  display: grid;
+  gap: clamp(40px, 6vh, 72px);
+}
+.head {
+  display: grid;
+  gap: 18px;
+}
+.head h2 {
+  max-width: 13ch;
+}
+.head :global(.t-label) {
+  color: #6b8247;
+}
+
+/* ---------- o palco preso à rolagem ---------- */
+.stage {
+  --W: min(92vw, 760px);
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+  perspective: 2200px;
+}
+.book {
+  position: relative;
+  width: var(--W);
+  aspect-ratio: 1.45;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 40px 50px rgb(36 20 13 / 0.28));
+}
+.page,
+.face {
+  position: relative;
+  container-type: inline-size;
+  background: #fbf8f0;
+  overflow: hidden;
+}
+.right {
+  grid-column: 2;
+  grid-row: 1;
+  border-radius: 2px 8px 8px 2px;
+  box-shadow: inset 14px 0 18px -14px rgb(36 20 13 / 0.35);
+}
+/* a capa gira sobre a lombada (borda esquerda da página da direita) */
+.cover {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+}
+.face {
+  position: absolute;
+  inset: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.front {
+  border-radius: 2px 8px 8px 2px;
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 0.22) 0 2.5%, rgb(255 255 255 / 0.06) 3% 4%, transparent 6%),
+    linear-gradient(160deg, #4f6235, var(--color-olive-700) 55%, #34431f);
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 4cqi;
+  padding: 8cqi;
+  color: #e9dfc4;
+  text-align: center;
+  overflow: visible;
+}
+.front::before {
+  content: "";
+  position: absolute;
+  inset: 4cqi 4cqi 4cqi 6cqi;
+  border: 1px solid rgb(233 223 196 / 0.35);
+  border-radius: 4px;
+  pointer-events: none;
+}
+.back {
+  transform: rotateY(180deg);
+  border-radius: 8px 2px 2px 8px;
+  box-shadow: inset -14px 0 18px -14px rgb(36 20 13 / 0.35);
+}
+.bookLabel {
+  font-size: max(8px, 3cqi);
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.bookMono {
+  width: 24cqi;
+  height: auto;
+  fill: #e9dfc4;
+}
+.bookTitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 11cqi;
+  line-height: 1.15;
+  max-width: 10ch;
+}
+.bookFor {
+  font-size: max(8px, 2.8cqi);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.seal {
+  position: absolute;
+  right: -5cqi;
+  bottom: 18%;
+  width: 18cqi;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%, #6d8452, #43542c 60%, #2c3a1b);
+  box-shadow: inset 0 0 0 1.4cqi rgb(0 0 0 / 0.12), inset 0 2px 3px rgb(255 255 255 / 0.25), 0 8px 18px -6px rgb(36 20 13 / 0.6);
+  transform: rotate(10deg);
+}
+.sealMono {
+  width: 8cqi;
+  height: auto;
+  fill: #efe6cf;
+}
+
+/* ---------- por dentro: o roteiro ---------- */
+.inside {
+  position: absolute;
+  inset: 7cqi 7cqi 6cqi;
+  display: grid;
+  align-content: start;
+  gap: 3.2cqi;
+  color: var(--color-earth-800);
+}
+.pLabel {
+  font-size: max(8px, 2.6cqi);
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #6b8247;
+}
+.pTitle {
+  font-family: var(--font-serif);
+  font-size: 7cqi;
+  line-height: 1.1;
+  color: var(--color-olive-700);
+}
+.photo {
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 6px 14px -8px rgb(36 20 13 / 0.5);
+}
+.map {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: var(--color-olive-700);
+}
+.map path {
+  fill: none;
+  stroke: var(--color-olive-700);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 4;
+}
+.map .mapLand {
+  stroke-dasharray: none;
+  stroke-opacity: 0.25;
+}
+.map text {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+}
+.day {
+  display: grid;
+  gap: 0.6cqi;
+  padding-bottom: 2.6cqi;
+  border-bottom: 1px dashed rgb(67 84 44 / 0.25);
+  font-size: max(9px, 3.5cqi);
+  line-height: 1.35;
+}
+.day b {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: max(10px, 4.2cqi);
+  color: var(--color-olive-700);
+}
+.dayPic {
+  grid-template-columns: 15cqi minmax(0, 1fr);
+  gap: 3cqi;
+  align-items: center;
+}
+.dayPic > div {
+  display: grid;
+  gap: 0.6cqi;
+}
+.thumb {
+  display: block;
+  width: 15cqi;
+  aspect-ratio: 1;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bookCap {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+  color: rgb(50 31 22 / 0.75);
+  text-align: center;
+}
+
+/* ---------- os diferenciais em volta ---------- */
+.points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 24px;
+  width: 100%;
+  order: 3;
+}
+.point {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgb(251 248 240 / 0.9);
+  box-shadow: 0 14px 30px -18px rgb(36 20 13 / 0.45);
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+  line-height: 1.25;
+  color: var(--color-olive-700);
+}
+.tick {
+  width: 22px;
+  height: auto;
+  fill: #6b8247;
+}
+@media (min-width: 80rem) {
+  .stage {
+    --W: min(50vw, 760px);
+  }
+  .points {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    pointer-events: none;
+  }
+  .point {
+    position: absolute;
+    width: min(300px, calc((100% - var(--W)) / 2 - 28px));
+  }
+  .p0 { left: 0; top: 4%; }
+  .p1 { left: 0; top: 38%; }
+  .p2 { left: 0; top: 72%; }
+  .p3 { right: 0; top: 16%; }
+  .p4 { right: 0; top: 56%; }
+}
+@media (max-width: 40rem) {
+  .points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* o mapinha da cidade */
+.map .land {
+  fill: #f1ebdc;
+  stroke: none;
+}
+.map .coast {
+  fill: none;
+  stroke: var(--color-olive-700);
+  stroke-width: 1.1;
+  stroke-dasharray: none;
+  stroke-opacity: 0.7;
+}
+.map {
+  -webkit-mask-image: radial-gradient(ellipse 75% 85% at 50% 45%, #000 60%, transparent 100%);
+  mask-image: radial-gradient(ellipse 75% 85% at 50% 45%, #000 60%, transparent 100%);
+}
+.map .sea {
+  fill: none;
+  stroke: rgb(132 156 193 / 0.6);
+  stroke-width: 1;
+  stroke-dasharray: none;
+  stroke-linecap: round;
+}
+.map .street {
+  fill: none;
+  stroke: rgb(67 84 44 / 0.16);
+  stroke-width: 0.8;
+  stroke-dasharray: none;
+}
+.map .river {
+  fill: none;
+  stroke: rgb(132 156 193 / 0.7);
+  stroke-width: 2.2;
+  stroke-dasharray: none;
+  stroke-linecap: round;
+}
+.map .park {
+  fill: rgb(185 192 152 / 0.45);
+  stroke: none;
+}
+.map .tree {
+  fill: rgb(67 84 44 / 0.5);
+  stroke: none;
+}
+.map :global(.routeDraw) {
+  fill: none;
+  stroke: var(--color-olive-700);
+  stroke-width: 1.3;
+  stroke-dasharray: 3 3;
+}
+.mapPin path {
+  fill: var(--color-olive-700);
+  stroke: none;
+}
+.mapPin .pinDot {
+  fill: #fbf8f0;
+}
+.compass path {
+  fill: var(--color-olive-700);
+  stroke: none;
+}
+.compass text {
+  font-size: 7px;
+  letter-spacing: 0;
+}
+
+/* celular: o caderno ocupa a largura útil, centralizado (92vw passava da margem) */
+@media (max-width: 80rem) {
+  .stage {
+    --W: min(100%, 760px);
+  }
+}

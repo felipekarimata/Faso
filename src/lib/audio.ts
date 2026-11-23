@@ -1,5 +1,5 @@
 /**
- * Trilha: piano e cordas, calmos e instrumentais (Kevin MacLeod, CC BY 4.0) que alternam faixa a faixa,
+ * Trilha: violino e cordas, leves e calmos (domínio público), que alternam faixa a faixa,
  * com ondas do mar por baixo (gravação CC0). Dentro de casa tudo soa abafado
  * (passa-baixa); ao atravessar a janela o filtro abre e as ondas chegam perto.
  * Sinos suaves acompanham as ações.
@@ -16,8 +16,11 @@ const KIND: Record<Kind, { waves: number }> = {
   savana: { waves: 0.3 },
 };
 
-// só piano e cordas: Crinoline Dreams, Gymnopedie No. 1, Simple Duet, There is Romance, Canon in D Major, Sapphire Isle
-export const TRACKS = [1, 2, 3, 4, 5, 6].map((n) => `/audio/piano-${n}.mp3`);
+// violino, leve e calmo: Canon (Pachelbel) e Air (Bach), cordas da banda da Força Aérea dos EUA.
+// Gravações do governo americano: domínio público, sem crédito obrigatório (Wikimedia Commons).
+export const TRACKS = ["/audio/violino-canon.mp3", "/audio/violino-air.mp3"];
+/** Um pouco mais devagar que o original, sem mudar o tom. */
+const RATE = 0.95;
 const WAVES = "/audio/ondas.mp3";
 
 export const SCENE_LEVEL: Record<string, number> = {
@@ -68,10 +71,12 @@ class Ambient {
     this.waves.connect(this.lp);
 
     // trilha: começa numa faixa ao acaso e segue alternando
-    this.track = Math.floor(Math.random() * TRACKS.length);
+    this.track = 0;
     const player = (this.player = new Audio());
     player.preload = "auto";
     player.src = TRACKS[this.track]!;
+    player.preservesPitch = true;
+    player.playbackRate = RATE;
     player.addEventListener("ended", () => this.next());
     ac.createMediaElementSource(player).connect(this.music);
 
@@ -88,7 +93,21 @@ class Ambient {
     if (!this.player) return;
     this.track = (this.track + 1) % TRACKS.length;
     this.player.src = TRACKS[this.track]!;
+    this.player.playbackRate = RATE;
     if (this.on) setTimeout(() => this.on && this.player?.play().catch(() => {}), 1200);
+  }
+
+  /** Passar a música (botão no topo): a atual some devagar e entra a próxima. */
+  skip() {
+    if (!this.ac || !this.player) return;
+    const t = this.ac.currentTime;
+    this.music.gain.cancelScheduledValues(t);
+    this.music.gain.setTargetAtTime(0, t, 0.25);
+    setTimeout(() => {
+      this.next();
+      const t2 = this.ac!.currentTime;
+      this.music.gain.setTargetAtTime(0.8, t2 + 1.2, 0.6);
+    }, 700);
   }
 
   set(on: boolean) {

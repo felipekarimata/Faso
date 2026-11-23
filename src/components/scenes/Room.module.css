@@ -110,8 +110,12 @@
 .today > p:first-child {
   color: var(--color-ink-muted);
 }
-.time {
-  color: var(--color-ink-muted);
+/* "Hoje, a nossa sugestão para você é": legível, sem competir com o nome do destino */
+.lede {
+  font-size: clamp(1.15rem, 1.7vw, 1.6rem);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-olive-700);
 }
 .welcome {
   font-family: var(--font-serif);
@@ -230,4 +234,68 @@
     height: 40svh;
     transform: translate(-50%, -10%);
   }
+}
+
+/* os botões da abertura: avançar para a janela ou entender a FASO */
+.leadCta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 30px;
+}
+.leadCta .open {
+  margin-top: 0;
+}
+.ghost {
+  height: 54px;
+  padding: 0 4px;
+  color: var(--color-olive-700);
+  font-size: 0.95rem;
+  background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.85em) / 100% 1px no-repeat;
+  transition: background-size 0.5s var(--ease-out-expo);
+}
+.ghost:hover {
+  background-size: 0 1px;
+}
+/* no celular a janela começa logo abaixo da frase: os botões ficariam sobre a foto */
+@media (max-width: 52rem) {
+  .leadCta {
+    display: none;
+  }
+}
+
+/* o país, discreto, embaixo do nome do destino */
+.where {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -4px 0 8px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+  color: var(--color-ink-muted);
+}
+.where svg {
+  width: 1.05em;
+  height: 1.05em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+/* sem o "Role para entrar": os botões já convidam */
+.hint {
+  display: none !important;
+}
+
+/* os dois botões, um em cima do outro, com a mesma largura */
+.leadCta {
+  flex-direction: column;
+  align-items: stretch;
+  width: max-content;
+  gap: 12px;
+}
+.leadCta .open {
+  justify-content: space-between;
 }

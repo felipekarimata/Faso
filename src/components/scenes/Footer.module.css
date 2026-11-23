@@ -1,72 +1,317 @@
 .footer {
   position: relative;
+}
+
+/* ---------- o convite sobre a foto ---------- */
+.hero {
+  position: relative;
+  min-height: 86svh;
+  display: grid;
+  align-items: end;
+  padding: clamp(120px, 18vh, 180px) var(--gutter-x) clamp(56px, 10vh, 110px);
+  color: var(--color-sand-50);
+  overflow: hidden;
+  overflow: clip;
+  isolation: isolate;
+}
+.heroImg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* véu escuro embaixo e à esquerda, onde mora o texto */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(to top, rgb(36 20 13 / 0.85) 0%, rgb(36 20 13 / 0.35) 45%, rgb(36 20 13 / 0.15) 100%),
+    linear-gradient(to right, rgb(36 20 13 / 0.45), transparent 65%);
+}
+.heroIn {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+  max-width: 40rem;
+}
+.heroIn :global(.t-label) {
+  color: rgb(238 236 227 / 0.8);
+}
+.heroH {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(3rem, 7.5vw, 7rem);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  text-shadow: 0 2px 40px rgb(20 12 8 / 0.35);
+}
+.heroP {
+  max-width: 34ch;
+  color: rgb(238 236 227 / 0.9);
+}
+.heroCta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.14);
+  border: 1px solid rgb(255 255 255 / 0.35);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), 0 16px 40px -16px rgb(10 6 4 / 0.6);
+  color: var(--color-sand-50);
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  transition: background 0.5s var(--ease-out-expo), color 0.5s var(--ease-out-expo);
+}
+.heroCta:hover {
   background: var(--color-sand-50);
   color: var(--color-olive-700);
-  padding: clamp(80px, 14vh, 140px) var(--gutter-x) 32px;
+}
+.heroCta svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+/* ---------- marca, destinos e rodapé ---------- */
+.body {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+  background: var(--color-sand-50);
+  color: var(--color-olive-700);
+  padding: clamp(72px, 12vh, 120px) var(--gutter-x) 32px;
   padding-bottom: max(32px, calc(env(safe-area-inset-bottom) + 96px));
   display: grid;
-  gap: clamp(56px, 9vh, 96px);
+  gap: clamp(48px, 7vh, 80px);
 }
-.top {
-  display: grid;
-  gap: 22px;
-  justify-items: start;
+.brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 40px;
+  padding-bottom: clamp(32px, 5vh, 56px);
+  border-bottom: 1px solid var(--color-line);
 }
 .logo {
-  width: clamp(200px, 26vw, 320px);
+  width: clamp(180px, 18vw, 260px);
   height: auto;
   fill: var(--color-olive-700);
 }
 .sig {
-  color: var(--color-ink-muted);
-}
-.cols {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--grid-gap);
-  border-top: 1px solid var(--color-line);
-  padding-top: 32px;
-}
-.cols :global(.t-label) {
-  color: var(--color-ink-muted);
-  margin-bottom: 8px;
-}
-.cols a {
   font-family: var(--font-serif);
-  font-size: var(--fs-h2);
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.4vw, 1.3rem);
+  line-height: 1.45;
+  color: var(--color-ink-muted);
+  max-width: 26ch;
+  text-align: right;
+}
+@media (max-width: 52rem) {
+  .sig {
+    text-align: left;
+  }
+}
+.dirs {
+  display: grid;
+  gap: 28px;
+}
+.dirsH {
+  color: var(--color-ink-muted);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 36px clamp(20px, 3vw, 44px);
+}
+.regionH {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+}
+.region ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.region a {
+  display: grid;
+  gap: 1px;
   color: var(--color-olive-700);
   text-decoration: none;
+}
+.region a span {
+  font-size: 0.95rem;
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  justify-self: start;
   transition: background-size 0.6s var(--ease-out-expo);
 }
-.cols a:hover {
+.region a:hover span {
   background-size: 100% 1px;
 }
+.region a small {
+  font-size: 0.78rem;
+  font-weight: 300;
+  color: var(--color-ink-muted);
+}
 .base {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
   gap: 12px 28px;
+  padding-top: 28px;
   font-size: 0.8125rem;
   color: var(--color-ink-muted);
 }
 .base a {
   color: inherit;
 }
-.music {
+.credit {
   margin-left: auto;
   font-size: 0.75rem;
   text-decoration: none;
-  opacity: 0.7;
 }
-.credit {
-  font-size: 0.75rem;
-  text-decoration: none;
+@media (max-width: 75rem) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media (max-width: 52rem) {
-  .cols {
-    grid-template-columns: 1fr;
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .music {
+  .credit {
     margin-left: 0;
+  }
+}
+
+/* a foto de outro destino, bem clara, atrás da lista */
+.bodyImg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: saturate(0.85) sepia(0.1);
+}
+.body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to bottom, var(--color-sand-50) 0%, rgb(238 236 227 / 0.35) 28%, rgb(238 236 227 / 0.25) 72%, rgb(238 236 227 / 0.8) 100%);
+}
+
+/* rodapé como um horizonte: texto na parte clara, a paisagem viva embaixo, o céu se dissolvendo no creme */
+.body {
+  padding-bottom: clamp(280px, 42vh, 480px);
+}
+.bodyImg {
+  top: auto;
+  bottom: 0;
+  height: 62%;
+  opacity: 1;
+  filter: none;
+  object-position: center 70%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 0.55) 30%, #000 60%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 0.55) 30%, #000 60%);
+}
+.body::before {
+  display: none;
+}
+
+/* a foto ocupa só a faixa de baixo; todo o texto fica sobre o creme */
+.bodyImg {
+  height: calc(clamp(280px, 42vh, 480px) + 120px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, rgb(0 0 0 / 0.6) 70px, #000 140px);
+  mask-image: linear-gradient(to bottom, transparent 0, rgb(0 0 0 / 0.6) 70px, #000 140px);
+}
+.base {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 24px;
+}
+.bodyImg {
+  height: clamp(280px, 42vh, 480px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, rgb(0 0 0 / 0.7) 80px, #000 150px);
+  mask-image: linear-gradient(to bottom, transparent 0, rgb(0 0 0 / 0.7) 80px, #000 150px);
+}
+
+.bodyImg {
+  object-position: center 30%;
+}
+
+/* título da região: no computador é só título; no celular vira sanfona */
+.regionH button {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  cursor: default;
+}
+.chev {
+  display: none;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  transition: transform 0.4s var(--ease-out-expo);
+}
+@media (max-width: 52rem) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .region {
+    border-bottom: 1px solid rgb(67 84 44 / 0.18);
+  }
+  .region:first-child {
+    border-top: 1px solid rgb(67 84 44 / 0.18);
+  }
+  .regionH {
+    margin: 0;
+  }
+  .regionH button {
+    cursor: pointer;
+    padding: 18px 0;
+  }
+  .regionH button:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 2px;
+  }
+  .chev {
+    display: block;
+  }
+  .region[data-open] .chev {
+    transform: rotate(180deg);
+  }
+  .region ul {
+    display: none;
+    padding: 0 0 20px;
+  }
+  .region[data-open] ul {
+    display: grid;
   }
 }

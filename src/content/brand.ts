@@ -9,7 +9,7 @@ export const BRAND = {
   instagram: "https://www.instagram.com/fasotraveldesign/",
   instagramLabel: "@fasotraveldesign",
   privacy: "https://www.fasotravel.com/pol%C3%ADtica-de-privacidade",
-  credit: "https://eyesbot.com.br",
+  credit: "https://www.eyesbot.com.br/ai",
   year: 2026,
   site: process.env.NEXT_PUBLIC_SITE_URL ?? "https://faso-site.vercel.app",
   /** Os fundadores, que assinam a carta (FA + SO). Confirmado pela FASO. */

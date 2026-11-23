@@ -159,6 +159,12 @@ export default function Room() {
         };
         tl.eventCallback("onUpdate", copy);
         copy();
+        tl.to("#lampShade", { opacity: 0.85, duration: 0.5 }, 1.2)
+          .to("#lampCone", { opacity: 1, duration: 0.6 }, 1.25)
+          .to(q(`.${s.lampGlow}`), { opacity: 1, duration: 0.6 }, 1.25)
+          .to("#caseLid", { rotate: 100, transformOrigin: "100% 100%", duration: 0.8, ease: "power2.out" }, 1.4)
+          .to("#caseClothes", { opacity: 1, duration: 0.4 }, 1.55)
+          .fromTo("#caseClothes", { y: 8 }, { y: 0, duration: 0.6, ease: "back.out(2)" }, 1.55);
         // a cortina já cede desde a primeira rolagem e abre de vez quando a frase de hoje sai
         tl.to("#curL", { x: -36, duration: 2.6, ease: "sine.inOut" }, 0.2)
           .to("#curR", { x: 36, duration: 2.6, ease: "sine.inOut" }, 0.2)
@@ -202,7 +208,7 @@ export default function Room() {
         .fromTo(["#curL", "#curR"], { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.6 }, 0.3)
         .fromTo(q(".fill-in"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.6 }, 0.9)
         .fromTo(split.words, { yPercent: 110 }, { yPercent: 0, stagger: 0.05, duration: 1.2, ease: "expo.out" }, 0.35)
-        .fromTo(q(`.${s.lead} p`), { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 1 }, 1.1);
+        .fromTo(q(`.${s.leadCta} > *`), { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.9, stagger: 0.1, ease: "expo.out" }, 1.4);
     },
     { scope: root, dependencies: [entered] },
   );
@@ -248,6 +254,10 @@ export default function Room() {
             <stop offset=".4" stopColor="#ffd98a" stopOpacity=".35" />
             <stop offset="1" stopColor="#ffd98a" stopOpacity="0" />
           </radialGradient>
+          <linearGradient id="gCone" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#ffd98a" stopOpacity=".55" />
+            <stop offset="1" stopColor="#ffd98a" stopOpacity="0" />
+          </linearGradient>
           <linearGradient id="gMirror" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stopColor="#cfd7e3" />
             <stop offset=".6" stopColor="#e9ece9" />
@@ -266,7 +276,6 @@ export default function Room() {
               <path d="M-3000 -3000H4600V820H-3000Z M820 820V360A180 180 0 0 1 1180 360V820Z" fillRule="evenodd" />
               <rect x="-3000" y="820" width="7600" height="3000" />
             </g>
-            <path className={`${s.ln} ${s.fine}`} d="M-3000 110H4600M-3000 120H4600" />
             <path className={s.ln} d="M-3000 806H812M1188 806H4600M-3000 820H4600" />
             <polygon id="beam" className={s.beam} points="830,820 1170,820 1560,1000 480,1000" fill="url(#gBeam)" opacity=".5" />
             <g id="leafL">
@@ -297,14 +306,27 @@ export default function Room() {
             {/* luminária de chão, entre a janela e a poltrona: acende à noite */}
             <ellipse cx="1260" cy="436" rx="210" ry="210" fill="url(#gLamp)" className={s.lampGlow} />
             <g transform="translate(-100 0)">
+              {/* quando a sugestão aparece, o abajur acende: a ideia da viagem */}
+              <polygon id="lampCone" points="1320,472 1400,472 1470,815 1250,815" fill="url(#gCone)" opacity="0" />
+              <path id="lampShade" d="M1316 472H1404L1388 400H1332Z" fill="#f6d27a" opacity="0" />
               <path className={`${s.ln} draw`} d="M1326 815A34 6 0 1 0 1394 815A34 6 0 1 0 1326 815M1360 815V472M1316 472H1404L1388 400H1332Z" />
             </g>
-            {/* mala de couro ao lado da janela */}
-            <g transform="translate(-520 0)">
-              <path className={`${s.ln} draw`} d="M1210 813V751Q1210 745 1216 745H1296Q1302 745 1302 751V813ZM1238 745V735H1274V745M1232 745V813M1280 745V813M1216 816a3 3 0 1 0 6 0M1290 816a3 3 0 1 0 6 0" />
+            {/* a mala, de lado: abre cheia de roupa quando a sugestão aparece (estamos preparando a viagem) */}
+            <g id="case" transform="translate(-330 0)">
+              <g id="caseClothes" opacity="0">
+                <path d="M664 752Q672 728 700 734Q712 722 734 730Q750 718 772 728Q792 722 808 738Q820 744 818 752Z" style={{ fill: "#efe6d2" }} className={s.ln} />
+                <path d="M676 746Q690 732 712 740Q730 734 744 744" fill="none" className={`${s.ln} ${s.fine}`} />
+                <path d="M742 742Q760 726 786 734Q800 738 806 748Z" style={{ fill: "#d7dcc6" }} className={s.ln} />
+                <path d="M690 750Q700 740 722 744L728 752Z" style={{ fill: "#b9c098" }} className={s.ln} />
+                <path d="M672 748Q652 752 648 780Q647 792 654 798" fill="none" className={s.ln} />
+              </g>
+              <path className={`${s.ln} draw`} d="M656 752H828Q834 752 834 758V806Q834 812 828 812H656Q650 812 650 806V758Q650 752 656 752ZM650 776H834M700 752V812M784 752V812M732 776V790H752V776M662 812V818M822 812V818" />
+              <g id="caseLid">
+                <path className={`${s.ln} draw`} d="M656 734H828Q834 734 834 740V752H650V740Q650 734 656 734ZM724 734V726Q724 722 728 722H756Q760 722 760 726V734" style={{ fill: "#f1ead9" }} />
+              </g>
             </g>
             {/* mesa com vaso, ao lado da mala */}
-            <g transform="translate(-14 0)">
+            <g transform="translate(-40 0)">
               <path className={`${s.ln} draw`} d="M594 700A46 8 0 1 0 686 700A46 8 0 1 0 594 700M640 708V808M610 812A30 5 0 1 0 670 812A30 5 0 1 0 610 812" />
               <path className={`${s.ln} draw`} d="M626 698Q616 668 630 648Q635 640 633 628H647Q645 640 650 648Q664 668 654 698ZM640 628Q636 588 606 556M640 628Q652 582 684 548M640 624Q642 590 648 558M606 556Q596 548 600 538M684 548Q694 540 692 530" />
             </g>
@@ -332,20 +354,25 @@ export default function Room() {
 
       <div className={`${s.copy} ${s.lead}`}>
         <h1 className="t-display">{lines(t.casa.h)}</h1>
-        <p className="t-lead">{lines(t.casa.p)}</p>
+        <div className={s.leadCta}>
+          <button className={s.open} onClick={() => scrollToY(getMark("mundo") ?? 0)} data-magnetic>
+            {t.casa.more}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+          <button className={s.open} onClick={() => scrollToY(getMark("diferenciais") ?? 0)} data-magnetic>
+            {t.casa.how}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+        </div>
       </div>
 
       <div className={`${s.copy} ${s.today}`}>
-        {returning && <p className={`${s.welcome} t-lead`}>{t.casa.welcome}</p>}
-        <p className="t-small">{t.casa.today}</p>
-        <h2 className={`${s.name} t-display`}>
-          {glue(name)}
-          <span className={`${s.country} t-label`}>{dest.region[locale]}</span>
-        </h2>
-        <p className={`${s.time} t-lead`} suppressHydrationWarning>
-          {t.casa.time(lt.text)}
+        <p className={s.lede}>{t.casa.today}</p>
+        <h2 className={`${s.name} t-display`}>{glue(name)}</h2>
+        <p className={s.where}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.8-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.3" /></svg>
+          {dest.region[locale]}
         </p>
-        <p className={`${s.season} t-small`}>{lines(t.casa.season)}</p>
         <button className={s.open} onClick={openWindow} data-magnetic>
           {t.casa.open}
           <svg viewBox="0 0 24 24" aria-hidden="true">

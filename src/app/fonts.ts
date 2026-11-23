@@ -22,10 +22,24 @@ export const poppins = localFont({
   fallback: ["system-ui", "sans-serif"],
 });
 
-/* Assinatura manuscrita da carta dos fundadores. */
+/* Assinaturas da carta dos fundadores: uma letra para cada um, manuscritas mas legíveis. */
 export const script = localFont({
   src: [{ path: "../fonts/mrs-saint-delafield.woff2", weight: "400", style: "normal" }],
   variable: "--font-script",
+  display: "swap",
+  fallback: ["cursive"],
+});
+export const script2 = localFont({
+  src: [{ path: "../fonts/herr.woff2", weight: "400", style: "normal" }],
+  variable: "--font-script2",
+  display: "swap",
+  fallback: ["cursive"],
+});
+
+/* Texto da carta dos fundadores: letra manuscrita, legível. */
+export const hand = localFont({
+  src: [{ path: "../fonts/caveat.woff2", weight: "500", style: "normal" }],
+  variable: "--font-hand",
   display: "swap",
   fallback: ["cursive"],
 });
